@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use ResistAI in your research or portfolio work, please cite it as below."
+title: "ResistAI: Antimicrobial Resistance Intelligence Platform"
+version: 0.5.0
+date-released: 2026-12-06
+license: MIT
+authors:
+  - family-names: "Mazumdar"
+    given-names: "Saurabh"
+abstract: "An interactive computational biology platform for exploring precomputed antimicrobial resistance (AMR) gene detections, resistance profiles, cross-species comparisons, gene co-occurrence networks, and genomic surveillance metadata."
+keywords:
+  - antimicrobial-resistance
+  - bioinformatics
+  - computational-biology
+  - streamlit
+  - amrfinderplus
+  - card-rgi

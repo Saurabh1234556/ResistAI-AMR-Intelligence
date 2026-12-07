@@ -11,6 +11,11 @@ PROVENANCE_MESSAGES: dict[str, str] = {
         "NCBI AMRFinderPlus reference test data. These are software test fixtures, "
         "not a representative epidemiological cohort."
     ),
+    Provenance.NCBI_SURVEILLANCE.value: (
+        "NCBI Pathogen Detection published surveillance data (snapshot PDG000000004.6500). "
+        "Genotypic detections do not confirm phenotypic resistance, and NCBI submissions "
+        "reflect sampling and submission biases."
+    ),
     Provenance.SYNTHETIC.value: (
         "Synthetic demonstration data. These records are artificially generated "
         "and must not be interpreted as biological evidence."
@@ -83,6 +88,11 @@ def get_provenance_display(provenance: str) -> tuple[str, str]:
     """Return display label and warning message for a provenance category."""
     if provenance == Provenance.SYNTHETIC.value:
         return "Synthetic Demo", PROVENANCE_MESSAGES[Provenance.SYNTHETIC.value]
+    if provenance == Provenance.NCBI_SURVEILLANCE.value:
+        return (
+            "NCBI Pathogen Detection — Published Surveillance Data",
+            PROVENANCE_MESSAGES[Provenance.NCBI_SURVEILLANCE.value],
+        )
     if provenance == Provenance.UPLOADED.value:
         return "User Uploaded", PROVENANCE_MESSAGES[Provenance.UPLOADED.value]
     return "Published Reference", PROVENANCE_MESSAGES[Provenance.PUBLISHED.value]

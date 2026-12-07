@@ -94,7 +94,8 @@ def test_streamlit_app_smoke_all_pages_and_datasets() -> None:
 
     # Verify all catalog datasets are selectable
     entries = discover_datasets()
-    assert len(entries) == 6
+    assert len(entries) >= 7
+    assert "ecoli_500_v2" in {e["dataset_id"] for e in entries}
     at.sidebar.selectbox[0].select("synthetic_amr_cohort").run()
     assert not at.exception
 

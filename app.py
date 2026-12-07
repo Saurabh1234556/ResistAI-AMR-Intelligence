@@ -11,11 +11,13 @@ from src.schema import Provenance
 from ui.cooccurrence_network import render_cooccurrence_network
 from ui.gene_explorer import render_gene_explorer
 from ui.overview import render_overview
+from ui.real_world_ecoli import render_real_world_ecoli
 from ui.research_reports import render_research_reports
 from ui.resistance_profiles import render_resistance_profiles
 from ui.species_comparison import render_species_comparison
 from ui.surveillance import render_surveillance
 from ui.theme import apply_scientific_theme, get_provenance_display
+from ui.ml_inference import render_ml_inference
 from ui.upload_analysis import render_upload_analysis
 
 PAGES = (
@@ -25,6 +27,8 @@ PAGES = (
     "Species Comparison",
     "Gene Co-occurrence Network",
     "Genomic Surveillance",
+    "Real-world E. coli Analysis",
+    "ML Resistance Inference",
     "Upload Analysis",
     "Research Reports",
 )
@@ -120,6 +124,10 @@ def main() -> None:
         render_cooccurrence_network(active_df, active_meta)
     elif page == "Genomic Surveillance":
         render_surveillance(active_df, active_meta)
+    elif page == "Real-world E. coli Analysis":
+        render_real_world_ecoli(active_df, active_meta)
+    elif page == "ML Resistance Inference":
+        render_ml_inference()
     elif page == "Upload Analysis":
         render_upload_analysis()
     elif page == "Research Reports":

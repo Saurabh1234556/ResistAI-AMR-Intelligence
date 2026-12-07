@@ -1,0 +1,154 @@
+{
+  "base_url": "http://localhost:8080",
+  "viewport_desktop": "1440x1000",
+  "viewport_mobile": "390x844",
+  "timestamp": 1796668613,
+  "workflows": [
+    {
+      "feature": "Overview Dashboard",
+      "browser_test": "Load dashboard, inspect KPI cards & Recharts SVGs",
+      "result": "PASS",
+      "evidence": "Rendered main dashboard with 3 SVGs; captured 03-dashboard.png"
+    },
+    {
+      "feature": "Protected Route Guard",
+      "browser_test": "Unauthenticated click on Projects redirects to AuthPage",
+      "result": "PASS",
+      "evidence": "Protected page rendered Sign In to ResistAI form; captured 01-login.png"
+    },
+    {
+      "feature": "Authentication (Invalid Login)",
+      "browser_test": "Submit invalid credentials and verify rejection",
+      "result": "PASS",
+      "evidence": "Invalid login rejected with error banner visible=True"
+    },
+    {
+      "feature": "Authentication (Register & Login)",
+      "browser_test": "Register dedicated synthetic QA user and verify login",
+      "result": "PASS",
+      "evidence": "Registered synthetic QA user and navigated into authenticated shell; captured 02-registration.png"
+    },
+    {
+      "feature": "Projects",
+      "browser_test": "Create QA project and verify project listing",
+      "result": "PASS",
+      "evidence": "Created 'QA E. coli Surveillance' and verified in project list (visible=True); captured 04-projects.png"
+    },
+    {
+      "feature": "Dataset Management",
+      "browser_test": "Upload synthetic CSV to Dataset Registry & test invalid file handling",
+      "result": "PASS",
+      "evidence": "Uploaded qa_synthetic_amr.csv (visible=True) and tested invalid .txt rejection; captured 05-dataset-management.png"
+    },
+    {
+      "feature": "Upload Analysis",
+      "browser_test": "Open Upload Analysis page and inspect upload workflow",
+      "result": "PASS",
+      "evidence": "Upload Analysis page rendered cleanly"
+    },
+    {
+      "feature": "ML Resistance Prediction",
+      "browser_test": "Run single prediction and synthetic batch prediction",
+      "result": "PASS",
+      "evidence": "Single prediction visible=True, Batch prediction QA_BATCH_1 visible=True; captured 06-ml-prediction.png & 07-prediction-results.png"
+    },
+    {
+      "feature": "Prediction History",
+      "browser_test": "Verify prediction history page loads persisted records",
+      "result": "PASS",
+      "evidence": "Prediction History rendered cleanly"
+    },
+    {
+      "feature": "Explainable AI (SHAP)",
+      "browser_test": "Inspect SHAP global feature importance and model explanation",
+      "result": "PASS",
+      "evidence": "Explainable AI rendered with 6 SVGs; captured 08-explainable-ai.png"
+    },
+    {
+      "feature": "AMR Analytics (Resistance Profiles)",
+      "browser_test": "Inspect antibiotic class and resistance profile charts",
+      "result": "PASS",
+      "evidence": "Resistance Profiles rendered 4 SVGs; captured 09-amr-analytics.png"
+    },
+    {
+      "feature": "Genomics Analytics (Gene Explorer)",
+      "browser_test": "Inspect gene prevalence and determinant explorer",
+      "result": "PASS",
+      "evidence": "Gene Explorer rendered 3 SVGs; captured 10-genomics-analytics.png"
+    },
+    {
+      "feature": "Co-occurrence Network",
+      "browser_test": "Navigate to Co-occurrence Network and verify render",
+      "result": "PASS",
+      "evidence": "Rendered 4530 chars and 2 SVGs"
+    },
+    {
+      "feature": "Species Comparison",
+      "browser_test": "Navigate to Species Comparison and verify render",
+      "result": "PASS",
+      "evidence": "Rendered 210 chars and 2 SVGs"
+    },
+    {
+      "feature": "Genomic Surveillance",
+      "browser_test": "Navigate to Genomic Surveillance and verify render",
+      "result": "PASS",
+      "evidence": "Rendered 431 chars and 3 SVGs"
+    },
+    {
+      "feature": "API / Model Info",
+      "browser_test": "Navigate to API / Model Info and verify render",
+      "result": "PASS",
+      "evidence": "Rendered 1712 chars and 1 SVGs"
+    },
+    {
+      "feature": "Analysis History",
+      "browser_test": "Navigate to Analysis History and verify render",
+      "result": "PASS",
+      "evidence": "Rendered 387 chars and 4 SVGs"
+    },
+    {
+      "feature": "Research Reports",
+      "browser_test": "Inspect Research Reports & export capabilities",
+      "result": "PASS",
+      "evidence": "Research Reports page rendered cleanly; captured 11-report-generation.png"
+    },
+    {
+      "feature": "Authentication (Logout)",
+      "browser_test": "Log out and verify protected pages require sign-in again",
+      "result": "PASS",
+      "evidence": "After logout, Projects returned to Sign In form=True"
+    },
+    {
+      "feature": "Mobile Responsiveness (390x844)",
+      "browser_test": "Verify mobile layout rendering without severe horizontal overflow",
+      "result": "PASS",
+      "evidence": "Mobile viewport 390x844 horizontal_overflow=False; captured 12-mobile-responsive.png"
+    },
+    {
+      "feature": "API Security & User Isolation",
+      "browser_test": "Verify unauthenticated 401 rejection and cross-user project isolation",
+      "result": "PASS",
+      "evidence": "Unauth /api/projects HTTP 401; User B access to User A project datasets HTTP 403 (Not authorized to access this project.)"
+    }
+  ],
+  "pages_checked": [],
+  "screenshots": [
+    "03-dashboard.png",
+    "01-login.png",
+    "02-registration.png",
+    "04-projects.png",
+    "05-dataset-management.png",
+    "06-ml-prediction.png",
+    "07-prediction-results.png",
+    "08-explainable-ai.png",
+    "09-amr-analytics.png",
+    "10-genomics-analytics.png",
+    "13-cooccurrence-network.png",
+    "14-genomic-surveillance.png",
+    "11-report-generation.png",
+    "12-mobile-responsive.png"
+  ],
+  "console_errors": [],
+  "network_errors": [],
+  "broken_images": []
+}

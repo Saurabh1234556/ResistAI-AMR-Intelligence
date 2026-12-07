@@ -1,0 +1,22 @@
+package	installed_mb	used_by_fastapi	used_by_streamlit	proposed_action
+streamlit	35.0	False	True	Exclude from requirements-api.txt (keep in requirements.txt)
+pyarrow	153.0	False	True	Exclude from requirements-api.txt (transitive via streamlit)
+plotly	68.0	False	True	Exclude from requirements-api.txt (keep in requirements.txt)
+pydeck	23.0	False	True	Exclude from requirements-api.txt (transitive via streamlit)
+altair	9.7	False	True	Exclude from requirements-api.txt (transitive via streamlit)
+tornado	4.1	False	True	Exclude from requirements-api.txt (transitive via streamlit)
+Bio (biopython)	21.0	False	True	Exclude from requirements-api.txt (keep in requirements.txt)
+openpyxl	2.9	False	True	Exclude from requirements-api.txt (keep in requirements.txt)
+nvidia-nccl-cu13	242.0	False	False	Replace xgboost>=3.4.0 with xgboost-cpu==3.4.0 in requirements-api.txt
+xgboost-cpu	~15-20	True	True	Required CPU-only XGBoost matching 3.4.0 inference parity
+shap	3.5	True	False	Keep in requirements-api.txt (required by Phase 3.3 XAI)
+llvmlite + numba	206.0	True	False	Transitive via shap; keep in requirements-api.txt
+scikit-learn	49.0	True	False	Keep in requirements-api.txt
+scipy	109.0	True	True	Keep in requirements-api.txt
+pandas	73.0	True	True	Keep in requirements-api.txt
+numpy	42.0	True	True	Keep in requirements-api.txt
+matplotlib	35.0	True	True	Keep in requirements-api.txt (imported by src/analytics & src/ml/evaluation)
+networkx	18.0	True	True	Keep in requirements-api.txt (imported by src/analytics/cooccurrence)
+fastapi + uvicorn + pydantic	~15	True	False	Keep in requirements-api.txt
+sqlalchemy + alembic + psycopg[binary]	~30	True	False	Keep in requirements-api.txt
+argon2-cffi + pyjwt + python-multipart + joblib	~5	True	False	Keep in requirements-api.txt

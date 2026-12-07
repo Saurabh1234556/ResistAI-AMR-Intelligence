@@ -1,0 +1,115 @@
+{
+  "dockerfile_backend_copy_paths": {
+    "src": {
+      "exists": true,
+      "ignored_by_git": false
+    },
+    "alembic.ini": {
+      "exists": true,
+      "ignored_by_git": false
+    },
+    "alembic": {
+      "exists": true,
+      "ignored_by_git": false
+    },
+    "docs": {
+      "exists": true,
+      "ignored_by_git": false
+    },
+    "data/dataset_catalog.json": {
+      "exists": true,
+      "ignored_by_git": false
+    },
+    "data/published": {
+      "exists": true,
+      "ignored_by_git": false
+    },
+    "data/demo": {
+      "exists": true,
+      "ignored_by_git": false
+    },
+    "data/processed/ecoli_500_v2": {
+      "exists": true,
+      "ignored_by_git": false
+    },
+    "data/processed/ml_experiments/phase3_3_xai": {
+      "exists": true,
+      "ignored_by_git": false
+    },
+    "data/processed/ml_experiments/phase3_4_models": {
+      "exists": true,
+      "ignored_by_git": false
+    }
+  },
+  "model_registry_count": 8,
+  "loaded_models": {
+    "ciprofloxacin": {
+      "model_version": "3.2.1-v1",
+      "validation_tier": "primary",
+      "algorithm": "RandomForest"
+    },
+    "ampicillin": {
+      "model_version": "3.2.1-v1",
+      "validation_tier": "primary",
+      "algorithm": "LogisticRegression"
+    },
+    "gentamicin": {
+      "model_version": "3.2.1-v1",
+      "validation_tier": "primary",
+      "algorithm": "XGBoost"
+    },
+    "trimethoprim-sulfamethoxazole": {
+      "model_version": "3.2.1-v1",
+      "validation_tier": "primary",
+      "algorithm": "XGBoost"
+    },
+    "tetracycline": {
+      "model_version": "3.2.1-v1",
+      "validation_tier": "primary",
+      "algorithm": "XGBoost"
+    },
+    "ceftriaxone": {
+      "model_version": "3.2.1-v1",
+      "validation_tier": "primary",
+      "algorithm": "XGBoost"
+    },
+    "amoxicillin-clavulanic acid": {
+      "model_version": "3.2.1-v1",
+      "validation_tier": "primary",
+      "algorithm": "XGBoost"
+    },
+    "meropenem": {
+      "model_version": "3.2.1-v1",
+      "validation_tier": "exploratory_only",
+      "algorithm": "XGBoost"
+    }
+  },
+  "smoke_prediction": {
+    "antibiotic": "ciprofloxacin",
+    "sample_id": "hygiene_smoke_001",
+    "predicted_classification": "Predicted Susceptible (S)",
+    "predicted_resistance_probability": 0.043306
+  },
+  "live_api_health": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "service": "ResistAI ML Inference API",
+      "registry_loaded": true,
+      "primary_models_count": 7,
+      "exploratory_models_count": 1,
+      "supported_primary_antibiotics": [
+        "ciprofloxacin",
+        "ampicillin",
+        "gentamicin",
+        "trimethoprim-sulfamethoxazole",
+        "tetracycline",
+        "ceftriaxone",
+        "amoxicillin-clavulanic acid"
+      ],
+      "exploratory_antibiotics": [
+        "meropenem"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "foreign_keys_enforced": true,
+  "unique_email_enforced": true,
+  "unique_project_name_per_owner_enforced": true,
+  "transaction_rollback_verified": true,
+  "concurrent_sessions_8_reads_4_workers": true,
+  "jsonb_columns_verified": [
+    "datasets.metadata_json",
+    "analysis_records.parameters_json",
+    "analysis_records.result_summary_json"
+  ]
+}

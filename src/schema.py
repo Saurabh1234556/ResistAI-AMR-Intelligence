@@ -13,6 +13,7 @@ class Provenance(str, Enum):
     """Data provenance categories required across all ResistAI records."""
 
     PUBLISHED = "Published Reference"
+    NCBI_SURVEILLANCE = "NCBI Pathogen Detection — Published Surveillance Data"
     UPLOADED = "User Uploaded"
     SYNTHETIC = "Synthetic Demonstration"
 

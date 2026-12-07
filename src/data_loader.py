@@ -12,7 +12,7 @@ import pandas as pd
 from src.parsers.amrfinder_parser import parse_amrfinder_tsv
 from src.parsers.detector import detect_format, load_amr_file
 from src.parsers.generic_parser import parse_generic_table
-from src.schema import CANONICAL_COLUMNS, ParserError, Provenance
+from src.schema import CANONICAL_COLUMNS, ParserError, Provenance, normalize_dataframe
 from src.validation import ValidationResult, validate_amr_dataframe
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -240,6 +240,14 @@ def load_dataset_by_id(
             sep = "\t" if full_path.suffix.lower() in {".tsv", ".txt"} else ","
             raw_cols = list(pd.read_csv(full_path, sep=sep, nrows=0).columns)
             df = parse_generic_table(full_path, provenance=provenance)
+        elif fmt == "ncbi_ecoli_cohort":
+            iso_rel = entry.get("isolates_path", "")
+            iso_path = Path(project_root) / iso_rel
+            df, raw_cols = load_ncbi_ecoli_cohort(
+                detections_path=full_path,
+                isolates_path=iso_path,
+                provenance=provenance,
+            )
         else:
             raw_cols = []
             df = load_amr_file(full_path, provenance=provenance)
@@ -264,6 +272,91 @@ def load_dataset_by_id(
             import_status="error",
             error_message=str(exc),
         )
+
+
+def load_ncbi_ecoli_cohort(
+    *,
+    detections_path: str | Path,
+    isolates_path: str | Path,
+    provenance: Provenance | str = Provenance.NCBI_SURVEILLANCE,
+    catalog_db_version: str = "2026-10-29.1",
+) -> tuple[pd.DataFrame, list[str]]:
+    """Load and join processed NCBI E. coli isolates and AMR detections.
+
+    Preserves NCBI isolate accessions, software/database versions, and explicit
+    annotation provenance without inventing unavailable coordinates or mechanisms.
+    """
+    det_path = Path(detections_path)
+    iso_path = Path(isolates_path)
+    if not det_path.is_file():
+        raise ParserError(f"AMR detections file not found: {det_path}")
+    if not iso_path.is_file():
+        raise ParserError(f"Isolates file not found: {iso_path}")
+
+    det_raw = pd.read_csv(det_path, sep="\t", dtype=str, keep_default_na=False)
+    iso_raw = pd.read_csv(iso_path, sep="\t", dtype=str, keep_default_na=False)
+    raw_cols = list(det_raw.columns)
+
+    if det_raw.empty or iso_raw.empty:
+        raise ParserError("NCBI E. coli cohort files cannot be empty.")
+    if "sample_id" not in det_raw.columns or "sample_id" not in iso_raw.columns:
+        raise ParserError("Both isolates and detections files must contain 'sample_id'.")
+
+    # Deduplicate isolates table on sample_id before left-joining detections
+    iso_dedup = iso_raw.drop_duplicates(subset=["sample_id"], keep="first").copy()
+    joined = det_raw.merge(
+        iso_dedup,
+        on="sample_id",
+        how="left",
+        suffixes=("", "_iso"),
+    )
+
+    # Rename detection fields to canonical schema names where applicable
+    canonical_input = joined.rename(
+        columns={
+            "element_name": "gene_name",
+            "sequence_identity": "identity_pct",
+            "coverage": "coverage_pct",
+        }
+    )
+
+    norm = normalize_dataframe(
+        canonical_input,
+        source_tool="NCBI Pathogen Detection (AMRFinderPlus)",
+        source_file=det_path.name,
+        provenance=provenance,
+    )
+
+    # Preserve extra NCBI cohort metadata columns alongside canonical columns
+    extra_cols = [
+        "isolate_id",
+        "assembly_accession",
+        "biosample_accession",
+        "country",
+        "isolation_source",
+        "amrfinderplus_version",
+        "refgene_db_version",
+    ]
+    for col in extra_cols:
+        if col in joined.columns:
+            series = joined[col].replace({"": pd.NA, "NA": pd.NA, "NULL": pd.NA})
+            norm[col] = series.values
+
+    # Explicit annotation provenance per detection row
+    def _annot_prov(row: pd.Series) -> str:
+        if pd.isna(row.get("gene_family")) and pd.isna(row.get("drug_class")):
+            return f"Unmapped in ReferenceGeneCatalog {catalog_db_version}"
+        iso_ver = str(row.get("refgene_db_version") or "")
+        if iso_ver == catalog_db_version:
+            return f"Version-matched (ReferenceGeneCatalog {catalog_db_version})"
+        return (
+            f"Cross-version mapped via ReferenceGeneCatalog {catalog_db_version} "
+            f"(isolate refgene_db_version={iso_ver or 'Unknown'})"
+        )
+
+    norm["catalog_db_version"] = catalog_db_version
+    norm["annotation_provenance"] = norm.apply(_annot_prov, axis=1)
+    return norm, raw_cols
 
 
 def load_all_catalog_datasets(

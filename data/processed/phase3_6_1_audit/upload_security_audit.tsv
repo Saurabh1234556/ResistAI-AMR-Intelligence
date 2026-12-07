@@ -1,0 +1,6 @@
+security_check	expected_behavior	observed_status	passed
+path_traversal_filename_sanitized	Sanitized inside upload_dir/<project_id>/	201 (safe filename)	True
+disallowed_extension_rejected	Rejected (.sh)	400	True
+oversized_upload_rejected	Rejected (> max_upload_bytes)	413	True
+explicit_raw_file_retention_false	storage_path = NULL when retain_raw_file=false	201 (raw_file_retained=False)	True
+cross_user_dataset_access_blocked	Rejected	403	True

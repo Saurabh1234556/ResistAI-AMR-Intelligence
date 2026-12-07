@@ -1,0 +1,4 @@
+comparison	candidate_unique	ecoli_500_v2_unique	exact_overlap	retained_non_overlapping	retained_with_usable_ris_ast
+Candidate Genotype+AST vs ecoli_500_v2 (target_acc)	10791	500	12	10779	8457
+Candidate Genotype+AST vs ecoli_500_v2 (biosample_acc)	10791	500	12	10779	8457
+Candidate Genotype+AST vs ecoli_500_v2 (asm_acc)	10570	406	12	10779	8457

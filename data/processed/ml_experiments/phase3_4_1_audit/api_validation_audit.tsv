@@ -1,0 +1,9 @@
+test_case	observed_status	expected_status	passed
+GET /health	200	200	True
+GET /models	200	200	True
+GET /models/ampicillin	200	200	True
+GET /models/unknown	404	404	True
+POST /predict valid + SHAP	200	200	True
+POST /predict leakage rejected	400	400	True
+POST /predict invalid threshold	422	422	True
+POST /predict/batch empty rejected	422	422	True

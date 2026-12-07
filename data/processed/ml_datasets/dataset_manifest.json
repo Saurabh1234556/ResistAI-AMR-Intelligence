@@ -1,0 +1,37 @@
+{
+  "dataset_id": "ncbi_ecoli_ml_ast_v1",
+  "provenance": "NCBI Pathogen Detection \u2014 Published Surveillance Data",
+  "source_snapshot": "PDG000000004.6500",
+  "source_checksums": {
+    "PDG000000004.6500.amr.metadata.full.tsv": "dec1e9284fe2fac587fe86f53d062792f0c342007b38e70d1f484804a730395d",
+    "ReferenceGeneCatalog.txt": "396ccc7b02ad9e56219abed6da513648b5f08259878ab3f8fdc3a6558ad55592"
+  },
+  "total_ecoli_genotype_ast_candidates": 10791,
+  "excluded_overlap_with_ecoli_500_v2": 12,
+  "non_overlapping_candidates": 10779,
+  "usable_ml_isolates_with_ris": 8457,
+  "unique_bioprojects": 73,
+  "genomic_feature_dimensions": [
+    8457,
+    990
+  ],
+  "split_verification_ciprofloxacin": {
+    "strategy": "StratifiedGroupKFold",
+    "grouping_controlled": true,
+    "n_splits": 5,
+    "n_samples": 7952
+  },
+  "software_versions": {
+    "python": "3.12.13",
+    "streamlit": "1.60.0",
+    "pandas": "3.0.5",
+    "numpy": "2.4.6",
+    "plotly": "6.9.0",
+    "networkx": "3.6.1",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "openpyxl": "3.1.5",
+    "biopython": "1.87"
+  },
+  "generated_at_utc": "2026-12-06T18:35:12Z"
+}

@@ -1,0 +1,52 @@
+{
+  "cohort_id": "ecoli_500_v2",
+  "source_snapshot": "PDG000000004.6500 (complete)",
+  "source_file_checksums": {
+    "PDG000000004.6500.amr.metadata.full.tsv": "dec1e9284fe2fac587fe86f53d062792f0c342007b38e70d1f484804a730395d",
+    "ReferenceGeneCatalog.txt": "396ccc7b02ad9e56219abed6da513648b5f08259878ab3f8fdc3a6558ad55592"
+  },
+  "random_seed": 42,
+  "sample_count": 500,
+  "annotation_source": "Gene symbols from NCBI amr.metadata.tsv; gene_family/drug_class/scope mapped via ReferenceGeneCatalog 2026-10-29.1",
+  "refgene_db_versions": {
+    "2026-03-24.1": 464,
+    "2026-08-07.1": 17,
+    "2026-05-15.1": 15,
+    "2026-10-29.1": 4
+  },
+  "analysis_parameters": {
+    "core_threshold_pct": 95.0,
+    "intermediate_threshold_pct": 10.0,
+    "cooccurrence_min_prevalence_pct": 5.0,
+    "cooccurrence_min_shared_isolates": 5,
+    "fdr_alpha": 0.05,
+    "bh_correction_scope": "Complete (k choose 2) hypothesis-testing family prior to display filters"
+  },
+  "cooccurrence_testing_stats": {
+    "total_hypotheses_tested": 666,
+    "valid_p_value_tests": 666,
+    "significant_before_display_filters": 325,
+    "retained_after_display_filters": 559,
+    "retained_after_fdr_and_display_filters": 319
+  },
+  "statistical_methods": [
+    "Isolate-level deduplicated gene prevalence (%)",
+    "Binary isolate-by-gene presence/absence matrix",
+    "Jaccard similarity",
+    "Phi correlation (zero-variance genes excluded)",
+    "Two-sided Fisher's exact test + complete-family Benjamini-Hochberg FDR"
+  ],
+  "software_versions": {
+    "python": "3.12.13",
+    "streamlit": "1.60.0",
+    "pandas": "3.0.5",
+    "numpy": "2.4.6",
+    "plotly": "6.9.0",
+    "networkx": "3.6.1",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "openpyxl": "3.1.5",
+    "biopython": "1.87"
+  },
+  "generated_at_utc": "2026-12-06T17:58:44Z"
+}

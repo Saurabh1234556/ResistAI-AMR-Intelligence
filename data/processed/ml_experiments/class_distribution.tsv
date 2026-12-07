@@ -1,0 +1,9 @@
+antibiotic	usable_rs_isolates	resistant_R	susceptible_S	resistant_pct	excluded_intermediate_I	excluded_nd	excluded_conflicting	bioproject_count
+ciprofloxacin	7952	1506	6446	18.94	162	0	1	61
+ampicillin	8027	3886	4141	48.41	18	0	1	54
+gentamicin	7625	1277	6348	16.75	112	0	0	62
+trimethoprim-sulfamethoxazole	7554	1568	5986	20.76	1	0	0	51
+tetracycline	7265	3110	4155	42.81	47	4	0	47
+ceftriaxone	7218	1656	5562	22.94	10	0	0	47
+amoxicillin-clavulanic acid	6637	958	5679	14.43	492	0	1	33
+meropenem	6429	104	6325	1.62	14	0	1	54

@@ -1,0 +1,132 @@
+isolation_source	normalized_source_category	isolate_count
+NA	Missing / Not Provided	184
+human	Human / Clinical Specimen	50
+stool	Human / Clinical Specimen	43
+urine	Human / Clinical Specimen	31
+blood	Human / Clinical Specimen	16
+feces	Ambiguous / Other	14
+clinical	Human / Clinical Specimen	9
+water	Environmental / Water	4
+cattle manure	Animal / Livestock	4
+animal-swine-market swine	Animal / Livestock	3
+Chicken Thighs	Food / Retail Meat	3
+not provided	Missing / Not Provided	3
+chicken	Animal / Livestock	3
+blood culture	Human / Clinical Specimen	3
+not collected	Missing / Not Provided	3
+cattle	Animal / Livestock	2
+rectal swab	Human / Clinical Specimen	2
+ground turkey	Food / Retail Meat	2
+Caecal Content	Ambiguous / Other	2
+milk	Ambiguous / Other	2
+wastewater	Environmental / Water	2
+Rectal swab	Human / Clinical Specimen	2
+avian	Animal / Livestock	2
+Host-associated strain	Ambiguous / Other	2
+Norway	Ambiguous / Other	2
+urine sample	Ambiguous / Other	2
+(blank)	Ambiguous / Other	1
+Animal-Cattle-Beef Cow (cecal)	Ambiguous / Other	1
+Abattoir [ENVO:01000925]; Gallus gallus [NCBITaxon:9031]; Chicken breast (skinless, boneless) [FOODON:02020235]; Food (raw) [FOODON:03311126]; Meat (skinless) [FOODON:00003468]; Meat (boneless) [FOODON:00003467]	Ambiguous / Other	1
+Caecum	Ambiguous / Other	1
+Animal-Cattle-Dairy Cow (cecal)	Ambiguous / Other	1
+Barn Environment	Ambiguous / Other	1
+Cattle Hide	Ambiguous / Other	1
+Celery	Ambiguous / Other	1
+Animal-Turkey-Young Turkey	Ambiguous / Other	1
+Guyana	Ambiguous / Other	1
+Gut	Ambiguous / Other	1
+Ground Pork	Ambiguous / Other	1
+Ground Beef	Food / Retail Meat	1
+Food (raw) [FOODON:03311126]; Meat (with bone) [FOODON:02010116]; Meat (with skin) [FOODON:02010111]; Abattoir [ENVO:01000925]; Gallus gallus [NCBITaxon:9031]; Meat (whole or parts) [FOODON:03317170]; Carcass [UBERON:0008979]	Ambiguous / Other	1
+Human rectal swab	Human / Clinical Specimen	1
+Human gut	Human / Clinical Specimen	1
+H?pitaux Universitaires - Henri Mondor	Ambiguous / Other	1
+Human, Food	Ambiguous / Other	1
+Human urine	Human / Clinical Specimen	1
+Intestinal content	Ambiguous / Other	1
+ICU staff rectal swab	Ambiguous / Other	1
+Minced meat	Ambiguous / Other	1
+Bladder stones	Ambiguous / Other	1
+CIPA	Ambiguous / Other	1
+Animal-Chicken-Young Chicken (cecal)	Ambiguous / Other	1
+Chicken Hearts	Ambiguous / Other	1
+Chicken Liver	Ambiguous / Other	1
+Chicken carcass rinse	Ambiguous / Other	1
+Chicken giblets (CG-1)	Ambiguous / Other	1
+Chickens	Ambiguous / Other	1
+Clinical material from animal (Neovison vison)	Ambiguous / Other	1
+Dairy milk	Ambiguous / Other	1
+Deep site	Ambiguous / Other	1
+ED Gut	Ambiguous / Other	1
+Faecal	Ambiguous / Other	1
+Faecal sample	Ambiguous / Other	1
+Channel catfish	Ambiguous / Other	1
+Chicken Breasts	Ambiguous / Other	1
+Chicken Gizzard (Giblets)	Ambiguous / Other	1
+Chicken Heart	Ambiguous / Other	1
+CSF	Human / Clinical Specimen	1
+animal-cattle-dairy cow	Ambiguous / Other	1
+animal-cattle-beef cow	Ambiguous / Other	1
+anal swabs	Ambiguous / Other	1
+abscess	Human / Clinical Specimen	1
+Wound/skin swab	Ambiguous / Other	1
+Yolk Sac	Ambiguous / Other	1
+WW Barachois	Ambiguous / Other	1
+Urine from DJ Stent	Ambiguous / Other	1
+Sea water	Ambiguous / Other	1
+UTI	Ambiguous / Other	1
+URINE, STRAIGHT CATH	Ambiguous / Other	1
+Swiss chicken meat	Ambiguous / Other	1
+Rectal Swab	Human / Clinical Specimen	1
+Respiratory tract material	Ambiguous / Other	1
+Pooled pig fecal samples collected from floor of farm	Ambiguous / Other	1
+Pork Chop	Ambiguous / Other	1
+Human feces	Human / Clinical Specimen	1
+Hospital wastewater	Ambiguous / Other	1
+Pig feces	Ambiguous / Other	1
+chicken house litter	Ambiguous / Other	1
+environmental	Ambiguous / Other	1
+fecal matter	Ambiguous / Other	1
+environment	Ambiguous / Other	1
+cloacal swab	Ambiguous / Other	1
+cloacae	Ambiguous / Other	1
+clinical sample	Ambiguous / Other	1
+bovine	Animal / Livestock	1
+beef	Food / Retail Meat	1
+bovine cow intestine large	Ambiguous / Other	1
+bile	Ambiguous / Other	1
+axillary swab	Ambiguous / Other	1
+arterial blood	Ambiguous / Other	1
+human - bacteraemia	Human / Clinical Specimen	1
+household environment	Ambiguous / Other	1
+hospital	Ambiguous / Other	1
+heart	Ambiguous / Other	1
+food	Ambiguous / Other	1
+ground beef	Food / Retail Meat	1
+fecal sample	Ambiguous / Other	1
+feces_23	Ambiguous / Other	1
+eggshells, hatchery	Ambiguous / Other	1
+packaged whole turkey	Ambiguous / Other	1
+mixed minced meat	Ambiguous / Other	1
+human faeces	Human / Clinical Specimen	1
+joint swab (Canis lupus familiaris)	Ambiguous / Other	1
+intrauterine swab	Ambiguous / Other	1
+litter	Ambiguous / Other	1
+ileostomy site	Ambiguous / Other	1
+rabbit	Ambiguous / Other	1
+pus	Ambiguous / Other	1
+poultry	Ambiguous / Other	1
+pond water	Ambiguous / Other	1
+pig caecum	Ambiguous / Other	1
+pig	Animal / Livestock	1
+rectal	Ambiguous / Other	1
+raw sewage	Ambiguous / Other	1
+soil	Environmental / Water	1
+skin/soft tissue	Ambiguous / Other	1
+sheep	Ambiguous / Other	1
+screen	Ambiguous / Other	1
+retail meat	Food / Retail Meat	1
+sputum	Human / Clinical Specimen	1
+strip steak	Ambiguous / Other	1
+yolk sac	Ambiguous / Other	1

@@ -1,0 +1,6 @@
+check	passed
+fastapi_connected_indicator	True
+species_ineligible_empty_state	True
+species_eligible_on_multi_species_cohort	True
+theme_toggle_dark_and_light	True
+mobile_responsive_drawer	True

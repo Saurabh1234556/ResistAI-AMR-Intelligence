@@ -71,6 +71,18 @@ streamlit run app.py
 
 See [docs/SCIENTIFIC_METHODS.md](docs/SCIENTIFIC_METHODS.md) for mathematical definitions of sample-aware prevalence, Jaccard similarity, phi correlation, Fisher's exact test, and Benjamini–Hochberg FDR correction.
 
+### Explainable AI (XAI)
+
+Phase 3.3 adds model-appropriate SHAP explanations (`src/ml/explainability/`), ReferenceGeneCatalog biological mapping, representative isolate local explanations, and 5-fold BioProject-grouped explanation stability analysis for the validated Phase 3.2.1 AMR models. See [docs/EXPLAINABLE_AI.md](docs/EXPLAINABLE_AI.md).
+
+### ML Inference Engine & FastAPI Service
+
+Phase 3.4 packages the validated Phase 3.2.1 models into a versioned inference engine (`src/ml/inference/`), a FastAPI REST service (`src/api/main.py`: `/health`, `/models`, `/predict`, `/predict/batch`), and a Streamlit **ML Resistance Inference** page (`ui/ml_inference.py`). See [docs/ML_INFERENCE_ENGINE.md](docs/ML_INFERENCE_ENGINE.md).
+
+### Dockerized Deployment (FastAPI + React + PostgreSQL)
+
+See [docs/DOCKER_ARCHITECTURE.md](docs/DOCKER_ARCHITECTURE.md) and [docs/DATABASE_SETUP.md](docs/DATABASE_SETUP.md) for running `docker-compose.postgres.yml` and `docker-compose.app.yml` alongside the Conda-hosted Streamlit app (`streamlit run app.py`).
+
 ## 10. Scientific Limitations
 
 * Genotypic AMR detections indicate sequence homology or curated mutations and do **not** confirm phenotypic antimicrobial susceptibility or guide clinical treatment.
@@ -81,7 +93,28 @@ See [docs/SCIENTIFIC_METHODS.md](docs/SCIENTIFIC_METHODS.md) for mathematical de
 
 See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream licenses, CARD/RGI non-commercial boundary notes, and full bibliographic citations.
 
-## 12. Testing
+## 12. Reproducibility: External NCBI Data & Active Model Artifacts
+
+### External NCBI Source Data
+The complete raw NCBI Pathogen Detection snapshot (`559,978,414` bytes) is excluded from Git due to GitHub file size limits. Full provenance (`source_url`, `original_filename`, `ncbi_snapshot_id`, `amrfinderplus_version`, `refgene_db_version`, `file_size_bytes`, and `sha256`) is recorded in [`data/external/ncbi_pathogen_detection/manifests/source_manifest.json`](data/external/ncbi_pathogen_detection/manifests/source_manifest.json).
+
+To download and verify the exact snapshot (`PDG000000004.6500`) against the manifest SHA256 before running acquisition/analysis:
+
+```bash
+mkdir -p data/external/ncbi_pathogen_detection/raw
+curl -fL -o data/external/ncbi_pathogen_detection/raw/PDG000000004.6500.amr.metadata.full.tsv \
+  "https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Escherichia_coli_Shigella/latest_snps/AMR/PDG000000004.6500.amr.metadata.tsv"
+echo "dec1e9284fe2fac587fe86f53d062792f0c342007b38e70d1f484804a730395d  data/external/ncbi_pathogen_detection/raw/PDG000000004.6500.amr.metadata.full.tsv" | sha256sum -c -
+```
+
+### Included Active Model Artifacts
+The repository includes `8` Phase 3.4 ML inference bundles registered in [`data/processed/ml_experiments/phase3_4_models/registry.json`](data/processed/ml_experiments/phase3_4_models/registry.json) under `data/processed/ml_experiments/phase3_4_models/`:
+- **Primary research/surveillance models (`7`)**: `ciprofloxacin`, `ampicillin`, `gentamicin`, `trimethoprim-sulfamethoxazole`, `tetracycline`, `ceftriaxone`, `amoxicillin-clavulanic acid`
+- **Exploratory model (`1`)**: `meropenem` (**exploratory only** due to `1.62%` resistant prevalence in the training cohort; must not be presented as a validated clinical prediction model)
+
+These models are research and surveillance tools only and do not provide clinical antimicrobial susceptibility testing (AST), MIC prediction, or clinical diagnostic capability.
+
+## 13. Testing
 
 ```bash
 cd ~/Projects/ResistAI
@@ -89,10 +122,10 @@ conda activate analysis
 python -m pytest -q
 ```
 
-## 13. Citation
+## 14. Citation
 
 See [CITATION.cff](CITATION.cff) for citing ResistAI, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for citing AMRFinderPlus, CARD/RGI, and statistical methods.
 
-## 14. License
+## 15. License
 
 ResistAI's original source code is released under the **MIT License** ([LICENSE](LICENSE)). Upstream tools and datasets retain their respective licenses.

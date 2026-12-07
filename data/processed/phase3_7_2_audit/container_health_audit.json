@@ -1,0 +1,23 @@
+{
+  "containers": {
+    "resistai-backend": {
+      "image_size_mb": 765.0,
+      "health": "healthy",
+      "restart_count": 0,
+      "xgboost_package": "xgboost-cpu==3.4.0",
+      "scikit_learn_pinned": "1.9.0"
+    },
+    "resistai-frontend": {
+      "image_size_mb": 74.7,
+      "health": "healthy",
+      "restart_count": 0,
+      "prediction_history_cache_invalidation_verified": true
+    },
+    "resistai-postgres": {
+      "image": "postgres:16 (16.16)",
+      "health": "healthy",
+      "restart_count": 0,
+      "port_binding": "127.0.0.1:5432:5432"
+    }
+  }
+}

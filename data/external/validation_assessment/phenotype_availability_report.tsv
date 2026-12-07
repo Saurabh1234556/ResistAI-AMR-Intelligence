@@ -1,0 +1,4 @@
+candidate_dataset	total_ecoli_with_ast	isolates_with_ris_calls	isolates_with_nd_only	unique_antibiotic_labels	mic_and_disk_available	testing_standard_available	notes
+NCBI Pathogen Detection AST (PDG000000004.6500)	10791	8477	2314	95	Yes (via AST Browser / BioSample antibiogram export)	Yes (in AST Browser export; not in amr.metadata.tsv)	amr.metadata.tsv provides summary drug=R/I/S/ND strings; 2,314 isolates have only ND calls and must be filtered when building R/I/S validation sets.
+Zenodo E. coli 7000-Strain Dataset (12692732)	Unknown	Unknown	Unknown	Unknown	Yes (MICs documented in publication)	Unknown	Not downloaded (6.09 GB).
+EMBL-EBI AMR Portal (CABBAGE 2026-07)	Unknown	Unknown	Unknown	Unknown	Yes (portal antibiograms)	Yes (EUCAST/CLSI documented)	Not downloaded yet (3.9 MB merged release).

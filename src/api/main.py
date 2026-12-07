@@ -8,11 +8,17 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
+from src.api.routes.analyses import router as analyses_router
 from src.api.routes.analytics import router as analytics_router
+from src.api.routes.auth import router as auth_router
+from src.api.routes.datasets import router as datasets_router
 from src.api.routes.health import router as health_router
 from src.api.routes.models import router as models_router
 from src.api.routes.predictions import router as predictions_router
+from src.api.routes.projects import router as projects_router
 from src.api.routes.xai import router as xai_router
+from src.db.config import get_database_settings
+from src.db.session import create_db_engine, make_session_factory
 from src.ml.inference.inference_logger import get_inference_logger
 from src.ml.inference.model_registry import DEFAULT_REGISTRY_PATH
 from src.ml.inference.prediction_engine import AMRPredictionEngine
@@ -22,6 +28,7 @@ def create_app(
     engine: AMRPredictionEngine | None = None,
     *,
     registry_path: str | Path = DEFAULT_REGISTRY_PATH,
+    database_url: str | None = None,
 ) -> FastAPI:
     """Create and configure the ResistAI FastAPI application."""
     app = FastAPI(
@@ -35,10 +42,13 @@ def create_app(
     )
     logger = get_inference_logger("resistai.api")
 
+    settings = get_database_settings()
+    reg_file = Path(registry_path) if registry_path != DEFAULT_REGISTRY_PATH else (settings.model_dir / "registry.json")
+
     if engine is not None:
         app.state.engine = engine
-    elif Path(registry_path).is_file():
-        app.state.engine = AMRPredictionEngine(registry_path=registry_path)
+    elif reg_file.is_file():
+        app.state.engine = AMRPredictionEngine(registry_path=reg_file)
     else:
         app.state.engine = None
 
@@ -51,22 +61,26 @@ def create_app(
             content={"detail": "Internal inference service error."},
         )
 
+    db_url = database_url or settings.database_url
+    db_engine = create_db_engine(db_url)
+    app.state.db_engine = db_engine
+    app.state.session_factory = make_session_factory(db_engine)
+
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=[
-            "http://localhost:5173",
-            "http://127.0.0.1:5173",
-            "http://localhost:4173",
-            "http://127.0.0.1:4173",
-        ],
+        allow_origins=list(settings.cors_origins),
         allow_credentials=False,
-        allow_methods=["GET", "POST"],
+        allow_methods=["GET", "POST", "PATCH", "DELETE"],
         allow_headers=["*"],
     )
 
     app.include_router(health_router)
+    app.include_router(auth_router)
+    app.include_router(projects_router)
+    app.include_router(datasets_router)
     app.include_router(models_router)
     app.include_router(predictions_router)
+    app.include_router(analyses_router)
     app.include_router(xai_router)
     app.include_router(analytics_router)
     return app

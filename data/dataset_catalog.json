@@ -96,6 +96,24 @@
       "expected_unique_contigs": 52,
       "description": "Reproducible synthetic 20-sample, 5-species demonstration dataset generated programmatically (seed=42) for testing multi-sample comparisons, co-occurrence networks, and surveillance views.",
       "limitations": "ENTIRELY SYNTHETIC: does not represent real bacterial populations or clinical susceptibility; for software demonstration and testing only."
+    },
+    {
+      "dataset_id": "ecoli_500_v2",
+      "dataset_name": "NCBI E. coli Real-world Cohort v2",
+      "source": "NCBI Pathogen Detection (PDG000000004.6500)",
+      "source_repository": "https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Escherichia_coli_Shigella/latest_snps/",
+      "tool_version": "4.2.7",
+      "original_filename": "PDG000000004.6500.amr.metadata.full.tsv",
+      "file_path": "data/processed/ecoli_500_v2/amr_detections.tsv",
+      "isolates_path": "data/processed/ecoli_500_v2/isolates.tsv",
+      "matrix_path": "data/processed/ecoli_500_v2/isolate_gene_matrix.csv",
+      "format": "ncbi_ecoli_cohort",
+      "provenance": "NCBI Pathogen Detection — Published Surveillance Data",
+      "expected_records": 4437,
+      "expected_unique_genes": 244,
+      "expected_unique_contigs": 0,
+      "description": "500 unique Escherichia coli isolates deterministically sampled (seed=42) from 516,776 eligible candidates in the complete NCBI Pathogen Detection snapshot PDG000000004.6500.",
+      "limitations": "Isolates span four AMRFinderPlus reference DB versions (2026-03-24.1, 2026-05-15.1, 2026-08-07.1, 2026-10-29.1); gene_family/drug_class annotations are mapped via ReferenceGeneCatalog 2026-10-29.1. Missing collection_year (82) or country (60) and NCBI submission biases apply."
     }
   ]
 }

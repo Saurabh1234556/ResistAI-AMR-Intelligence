@@ -1,0 +1,19 @@
+{
+  "phase": "3.6",
+  "schema_tables": [
+    "users",
+    "projects",
+    "datasets",
+    "prediction_records",
+    "analysis_records",
+    "reports",
+    "audit_events"
+  ],
+  "alembic_initial_revision": "0001_initial_schema",
+  "password_hashing": "Argon2id (argon2-cffi)",
+  "token_auth": "JWT HS256 (PyJWT)",
+  "postgresql_ddl_compiled": true,
+  "local_postgres_daemon_present": false,
+  "migration_and_e2e_tested_on": "Isolated SQLite + SQLAlchemy 2.x + Alembic + PostgreSQL DDL compilation",
+  "raw_prediction_inputs_persisted_by_default": false
+}

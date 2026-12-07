@@ -1,0 +1,9 @@
+antibiotic	n_tested_rows	max_prob_diff_vs_training_pipeline	deterministic_diff	parity_pass
+ciprofloxacin	25	4.9e-07	0.0	True
+ampicillin	25	5e-07	0.0	True
+gentamicin	25	5e-07	0.0	True
+trimethoprim-sulfamethoxazole	25	4.7e-07	0.0	True
+tetracycline	25	4.8e-07	0.0	True
+ceftriaxone	25	4.6e-07	0.0	True
+amoxicillin-clavulanic acid	25	4.9e-07	0.0	True
+meropenem	25	4.9e-07	0.0	True

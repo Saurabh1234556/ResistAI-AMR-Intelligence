@@ -1,0 +1,12 @@
+{
+  "data_external_mb": 540.29,
+  "data_processed_total_mb": 82.63,
+  "data_processed_ml_experiments_model_artifacts_mb": 58.67,
+  "data_processed_ml_experiments_phase3_4_models_mb": 12.68,
+  "data_processed_ml_experiments_phase3_3_xai_mb": 4.15,
+  "data_processed_ecoli_500_v2_mb": 2.51,
+  "data_processed_ml_datasets_mb": 2.25,
+  "data_demo_mb": 0.03,
+  "data_published_mb": 0.03,
+  "data_uploads_mb": 0.0
+}

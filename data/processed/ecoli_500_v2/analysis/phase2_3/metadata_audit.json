@@ -1,0 +1,85 @@
+{
+  "phase": "2.3",
+  "cohort_id": "ecoli_500_v2",
+  "source_snapshot": "PDG000000004.6500 (complete)",
+  "source_file_checksums": {
+    "PDG000000004.6500.amr.metadata.full.tsv": "dec1e9284fe2fac587fe86f53d062792f0c342007b38e70d1f484804a730395d",
+    "ReferenceGeneCatalog.txt": "396ccc7b02ad9e56219abed6da513648b5f08259878ab3f8fdc3a6558ad55592"
+  },
+  "selection_method": "Deterministic uniform random sampling without replacement",
+  "random_seed": 42,
+  "total_isolates": 500,
+  "min_group_size_prevalence": 15,
+  "min_stratum_size_cooccurrence": 50,
+  "field_completeness": [
+    {
+      "field": "collection_year",
+      "populated_count": 418,
+      "missing_count": 82,
+      "populated_pct": 83.6,
+      "missing_pct": 16.4
+    },
+    {
+      "field": "country",
+      "populated_count": 440,
+      "missing_count": 60,
+      "populated_pct": 88.0,
+      "missing_pct": 12.0
+    },
+    {
+      "field": "location",
+      "populated_count": 440,
+      "missing_count": 60,
+      "populated_pct": 88.0,
+      "missing_pct": 12.0
+    },
+    {
+      "field": "isolation_source",
+      "populated_count": 316,
+      "missing_count": 184,
+      "populated_pct": 63.2,
+      "missing_pct": 36.8
+    },
+    {
+      "field": "assembly_accession",
+      "populated_count": 406,
+      "missing_count": 94,
+      "populated_pct": 81.2,
+      "missing_pct": 18.8
+    },
+    {
+      "field": "biosample_accession",
+      "populated_count": 500,
+      "missing_count": 0,
+      "populated_pct": 100.0,
+      "missing_pct": 0.0
+    },
+    {
+      "field": "amrfinderplus_version",
+      "populated_count": 500,
+      "missing_count": 0,
+      "populated_pct": 100.0,
+      "missing_pct": 0.0
+    },
+    {
+      "field": "refgene_db_version",
+      "populated_count": 500,
+      "missing_count": 0,
+      "populated_pct": 100.0,
+      "missing_pct": 0.0
+    }
+  ],
+  "software_versions": {
+    "python": "3.12.13",
+    "streamlit": "1.60.0",
+    "pandas": "3.0.5",
+    "numpy": "2.4.6",
+    "plotly": "6.9.0",
+    "networkx": "3.6.1",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "openpyxl": "3.1.5",
+    "biopython": "1.87"
+  },
+  "generated_at_utc": "2026-12-07T18:08:20Z"
+}

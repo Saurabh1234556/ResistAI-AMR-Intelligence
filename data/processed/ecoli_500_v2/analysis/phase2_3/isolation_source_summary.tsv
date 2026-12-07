@@ -1,0 +1,7 @@
+normalized_source_category	isolate_count	isolates_with_acquired	median_acquired_richness	mean_acquired_richness	pct_with_acquired	eligible_for_comparison
+Missing / Not Provided	190	104	1.0	3.75	54.74	True
+Human / Clinical Specimen	166	98	2.0	4.22	59.04	True
+Ambiguous / Other	112	73	3.5	4.42	65.18	True
+Animal / Livestock	16	12	6.0	6.06	75.0	True
+Food / Retail Meat	9	4	0.0	2.56	44.44	False
+Environmental / Water	7	3	0.0	4.71	42.86	False

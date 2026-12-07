@@ -1,0 +1,9 @@
+antibiotic	validation_tier	model_algorithm	calibration_status	api_probability	baseline_probability	prob_abs_diff	top_shap_abs_diff	classification_match	parity_pass
+ampicillin	primary	LogisticRegression	sigmoid_calibrated (training-only CV)	0.926142	0.926142	0.0	0.0	True	True
+ciprofloxacin	primary	RandomForest	uncalibrated_preferred (calibration degraded Brier 0.0503 -> 0.0662)	0.581009	0.581009	0.0	0.0	True	True
+gentamicin	primary	XGBoost	sigmoid_calibrated (training-only CV)	0.966925	0.966925	0.0	0.0	True	True
+trimethoprim-sulfamethoxazole	primary	XGBoost	sigmoid_calibrated (training-only CV)	0.944688	0.944688	0.0	0.0	True	True
+tetracycline	primary	XGBoost	sigmoid_calibrated (training-only CV)	0.981743	0.981743	0.0	0.0	True	True
+ceftriaxone	primary	XGBoost	sigmoid_calibrated (training-only CV)	0.961846	0.961846	0.0	0.0	True	True
+amoxicillin-clavulanic acid	primary	XGBoost	sigmoid_calibrated (training-only CV)	0.868272	0.868272	0.0	0.0	True	True
+meropenem	exploratory_only	XGBoost	sigmoid_calibrated (training-only CV)	0.553784	0.553784	0.0	0.0	True	True

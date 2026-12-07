@@ -1,0 +1,39 @@
+{
+  "phase": "2.2",
+  "cohort_id": "ecoli_500_v2",
+  "source_snapshot": "PDG000000004.6500 (complete)",
+  "source_file_checksums": {
+    "PDG000000004.6500.amr.metadata.full.tsv": "dec1e9284fe2fac587fe86f53d062792f0c342007b38e70d1f484804a730395d",
+    "ReferenceGeneCatalog.txt": "396ccc7b02ad9e56219abed6da513648b5f08259878ab3f8fdc3a6558ad55592"
+  },
+  "random_seed": 42,
+  "total_isolates": 500,
+  "acquired_summary": {
+    "total_isolates": 500,
+    "acquired_detections": 2116,
+    "unique_acquired_genes": 130,
+    "unique_acquired_families": 88,
+    "isolates_with_acquired_gene": 294,
+    "richness_stats": {
+      "min": 0,
+      "q25": 0.0,
+      "median": 2.0,
+      "mean": 4.12,
+      "q75": 8.0,
+      "max": 22
+    }
+  },
+  "software_versions": {
+    "python": "3.12.13",
+    "streamlit": "1.60.0",
+    "pandas": "3.0.5",
+    "numpy": "2.4.6",
+    "plotly": "6.9.0",
+    "networkx": "3.6.1",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "openpyxl": "3.1.5",
+    "biopython": "1.87"
+  },
+  "generated_at_utc": "2026-12-06T18:01:13Z"
+}

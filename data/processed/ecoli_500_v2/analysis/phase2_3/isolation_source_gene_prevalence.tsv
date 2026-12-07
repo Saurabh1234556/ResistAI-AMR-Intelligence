@@ -1,0 +1,33 @@
+normalized_source_category	gene_symbol	isolate_count	denominator_isolates	prevalence_pct	ci95_low_pct	ci95_high_pct
+Missing / Not Provided	sul2	56	190	29.47	23.45	36.31
+Missing / Not Provided	tet(A)	45	190	23.68	18.2	30.21
+Missing / Not Provided	aph(3'')-Ib	54	190	28.42	22.48	35.21
+Missing / Not Provided	aph(6)-Id	53	190	27.89	22.0	34.66
+Missing / Not Provided	blaTEM-1	51	190	26.84	21.05	33.56
+Missing / Not Provided	sul1	33	190	17.37	12.64	23.39
+Missing / Not Provided	mph(A)	30	190	15.79	11.29	21.65
+Missing / Not Provided	mrx(A)	30	190	15.79	11.29	21.65
+Human / Clinical Specimen	sul2	40	166	24.1	18.22	31.14
+Human / Clinical Specimen	tet(A)	41	166	24.7	18.76	31.78
+Human / Clinical Specimen	aph(3'')-Ib	40	166	24.1	18.22	31.14
+Human / Clinical Specimen	aph(6)-Id	40	166	24.1	18.22	31.14
+Human / Clinical Specimen	blaTEM-1	37	166	22.29	16.63	29.21
+Human / Clinical Specimen	sul1	44	166	26.51	20.38	33.7
+Human / Clinical Specimen	mph(A)	34	166	20.48	15.04	27.26
+Human / Clinical Specimen	mrx(A)	34	166	20.48	15.04	27.26
+Ambiguous / Other	sul2	30	112	26.79	19.45	35.66
+Ambiguous / Other	tet(A)	40	112	35.71	27.45	44.93
+Ambiguous / Other	aph(3'')-Ib	30	112	26.79	19.45	35.66
+Ambiguous / Other	aph(6)-Id	31	112	27.68	20.24	36.6
+Ambiguous / Other	blaTEM-1	30	112	26.79	19.45	35.66
+Ambiguous / Other	sul1	24	112	21.43	14.84	29.91
+Ambiguous / Other	mph(A)	14	112	12.5	7.59	19.89
+Ambiguous / Other	mrx(A)	14	112	12.5	7.59	19.89
+Animal / Livestock	sul2	7	16	43.75	23.1	66.82
+Animal / Livestock	tet(A)	9	16	56.25	33.18	76.9
+Animal / Livestock	aph(3'')-Ib	6	16	37.5	18.48	61.36
+Animal / Livestock	aph(6)-Id	6	16	37.5	18.48	61.36
+Animal / Livestock	blaTEM-1	4	16	25.0	10.18	49.5
+Animal / Livestock	sul1	3	16	18.75	6.59	43.01
+Animal / Livestock	mph(A)	2	16	12.5	3.5	36.02
+Animal / Livestock	mrx(A)	2	16	12.5	3.5	36.02

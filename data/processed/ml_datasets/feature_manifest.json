@@ -1,0 +1,41 @@
+{
+  "total_isolates": 8457,
+  "blocks": {
+    "acq": {
+      "n_features": 241,
+      "prefix": "acq__",
+      "missing_values": 0,
+      "provenance": "AMRFinderPlus + ReferenceGeneCatalog binary presence/absence"
+    },
+    "mut": {
+      "n_features": 547,
+      "prefix": "mut__",
+      "missing_values": 0,
+      "provenance": "AMRFinderPlus + ReferenceGeneCatalog binary presence/absence"
+    },
+    "int": {
+      "n_features": 10,
+      "prefix": "int__",
+      "missing_values": 0,
+      "provenance": "AMRFinderPlus + ReferenceGeneCatalog binary presence/absence"
+    },
+    "fam": {
+      "n_features": 166,
+      "prefix": "fam__",
+      "missing_values": 0,
+      "provenance": "AMRFinderPlus + ReferenceGeneCatalog binary presence/absence"
+    },
+    "cls": {
+      "n_features": 26,
+      "prefix": "cls__",
+      "missing_values": 0,
+      "provenance": "AMRFinderPlus + ReferenceGeneCatalog binary presence/absence"
+    },
+    "meta": {
+      "n_features": 2,
+      "prefix": "meta__",
+      "missing_values": 289,
+      "provenance": "Isolate metadata (kept separate from genomic predictors)"
+    }
+  }
+}

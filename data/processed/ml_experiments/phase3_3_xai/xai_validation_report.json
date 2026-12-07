@@ -1,0 +1,276 @@
+{
+  "phase": "3.3",
+  "no_phenotype_leakage": true,
+  "preprocessing_fitted_on_train_only": true,
+  "model_selection_source": "Phase 3.2.1 inner_cv_pr_auc",
+  "primary_antibiotics_count": 7,
+  "exploratory_antibiotics_count": 1,
+  "unique_top20_features_annotated": 78,
+  "catalog_matched_top_features": 69,
+  "category_contributions": [
+    {
+      "antibiotic": "amoxicillin-clavulanic acid",
+      "validation_tier": "primary",
+      "feature_category": "Gene family",
+      "n_features": 166,
+      "total_mean_abs_shap": 2.697505,
+      "total_shap_share_pct": 60.43
+    },
+    {
+      "antibiotic": "amoxicillin-clavulanic acid",
+      "validation_tier": "primary",
+      "feature_category": "Drug class",
+      "n_features": 26,
+      "total_mean_abs_shap": 0.677023,
+      "total_shap_share_pct": 15.17
+    },
+    {
+      "antibiotic": "amoxicillin-clavulanic acid",
+      "validation_tier": "primary",
+      "feature_category": "Point mutation",
+      "n_features": 547,
+      "total_mean_abs_shap": 0.503158,
+      "total_shap_share_pct": 11.27
+    },
+    {
+      "antibiotic": "amoxicillin-clavulanic acid",
+      "validation_tier": "primary",
+      "feature_category": "Acquired AMR gene",
+      "n_features": 241,
+      "total_mean_abs_shap": 0.43229,
+      "total_shap_share_pct": 9.68
+    },
+    {
+      "antibiotic": "amoxicillin-clavulanic acid",
+      "validation_tier": "primary",
+      "feature_category": "Intrinsic determinant",
+      "n_features": 10,
+      "total_mean_abs_shap": 0.153922,
+      "total_shap_share_pct": 3.45
+    },
+    {
+      "antibiotic": "ampicillin",
+      "validation_tier": "primary",
+      "feature_category": "Gene family",
+      "n_features": 166,
+      "total_mean_abs_shap": 5.482052,
+      "total_shap_share_pct": 44.34
+    },
+    {
+      "antibiotic": "ampicillin",
+      "validation_tier": "primary",
+      "feature_category": "Acquired AMR gene",
+      "n_features": 241,
+      "total_mean_abs_shap": 5.041915,
+      "total_shap_share_pct": 40.78
+    },
+    {
+      "antibiotic": "ampicillin",
+      "validation_tier": "primary",
+      "feature_category": "Point mutation",
+      "n_features": 547,
+      "total_mean_abs_shap": 1.153485,
+      "total_shap_share_pct": 9.33
+    },
+    {
+      "antibiotic": "ampicillin",
+      "validation_tier": "primary",
+      "feature_category": "Drug class",
+      "n_features": 26,
+      "total_mean_abs_shap": 0.508786,
+      "total_shap_share_pct": 4.12
+    },
+    {
+      "antibiotic": "ampicillin",
+      "validation_tier": "primary",
+      "feature_category": "Intrinsic determinant",
+      "n_features": 10,
+      "total_mean_abs_shap": 0.178205,
+      "total_shap_share_pct": 1.44
+    },
+    {
+      "antibiotic": "ceftriaxone",
+      "validation_tier": "primary",
+      "feature_category": "Gene family",
+      "n_features": 166,
+      "total_mean_abs_shap": 3.579676,
+      "total_shap_share_pct": 65.65
+    },
+    {
+      "antibiotic": "ceftriaxone",
+      "validation_tier": "primary",
+      "feature_category": "Point mutation",
+      "n_features": 547,
+      "total_mean_abs_shap": 0.655708,
+      "total_shap_share_pct": 12.03
+    },
+    {
+      "antibiotic": "ceftriaxone",
+      "validation_tier": "primary",
+      "feature_category": "Drug class",
+      "n_features": 26,
+      "total_mean_abs_shap": 0.654774,
+      "total_shap_share_pct": 12.01
+    },
+    {
+      "antibiotic": "ceftriaxone",
+      "validation_tier": "primary",
+      "feature_category": "Acquired AMR gene",
+      "n_features": 241,
+      "total_mean_abs_shap": 0.493349,
+      "total_shap_share_pct": 9.05
+    },
+    {
+      "antibiotic": "ceftriaxone",
+      "validation_tier": "primary",
+      "feature_category": "Intrinsic determinant",
+      "n_features": 10,
+      "total_mean_abs_shap": 0.069273,
+      "total_shap_share_pct": 1.27
+    },
+    {
+      "antibiotic": "ciprofloxacin",
+      "validation_tier": "primary",
+      "feature_category": "Point mutation",
+      "n_features": 547,
+      "total_mean_abs_shap": 0.317234,
+      "total_shap_share_pct": 60.12
+    },
+    {
+      "antibiotic": "ciprofloxacin",
+      "validation_tier": "primary",
+      "feature_category": "Acquired AMR gene",
+      "n_features": 241,
+      "total_mean_abs_shap": 0.210396,
+      "total_shap_share_pct": 39.88
+    },
+    {
+      "antibiotic": "gentamicin",
+      "validation_tier": "primary",
+      "feature_category": "Acquired AMR gene",
+      "n_features": 241,
+      "total_mean_abs_shap": 5.836053,
+      "total_shap_share_pct": 100.0
+    },
+    {
+      "antibiotic": "meropenem",
+      "validation_tier": "exploratory_only",
+      "feature_category": "Gene family",
+      "n_features": 166,
+      "total_mean_abs_shap": 2.478244,
+      "total_shap_share_pct": 39.45
+    },
+    {
+      "antibiotic": "meropenem",
+      "validation_tier": "exploratory_only",
+      "feature_category": "Point mutation",
+      "n_features": 547,
+      "total_mean_abs_shap": 1.375861,
+      "total_shap_share_pct": 21.9
+    },
+    {
+      "antibiotic": "meropenem",
+      "validation_tier": "exploratory_only",
+      "feature_category": "Acquired AMR gene",
+      "n_features": 241,
+      "total_mean_abs_shap": 1.233408,
+      "total_shap_share_pct": 19.63
+    },
+    {
+      "antibiotic": "meropenem",
+      "validation_tier": "exploratory_only",
+      "feature_category": "Drug class",
+      "n_features": 26,
+      "total_mean_abs_shap": 0.662119,
+      "total_shap_share_pct": 10.54
+    },
+    {
+      "antibiotic": "meropenem",
+      "validation_tier": "exploratory_only",
+      "feature_category": "Intrinsic determinant",
+      "n_features": 10,
+      "total_mean_abs_shap": 0.532713,
+      "total_shap_share_pct": 8.48
+    },
+    {
+      "antibiotic": "tetracycline",
+      "validation_tier": "primary",
+      "feature_category": "Drug class",
+      "n_features": 26,
+      "total_mean_abs_shap": 4.135106,
+      "total_shap_share_pct": 58.07
+    },
+    {
+      "antibiotic": "tetracycline",
+      "validation_tier": "primary",
+      "feature_category": "Acquired AMR gene",
+      "n_features": 241,
+      "total_mean_abs_shap": 2.020544,
+      "total_shap_share_pct": 28.38
+    },
+    {
+      "antibiotic": "tetracycline",
+      "validation_tier": "primary",
+      "feature_category": "Gene family",
+      "n_features": 166,
+      "total_mean_abs_shap": 0.464663,
+      "total_shap_share_pct": 6.53
+    },
+    {
+      "antibiotic": "tetracycline",
+      "validation_tier": "primary",
+      "feature_category": "Intrinsic determinant",
+      "n_features": 10,
+      "total_mean_abs_shap": 0.273439,
+      "total_shap_share_pct": 3.84
+    },
+    {
+      "antibiotic": "tetracycline",
+      "validation_tier": "primary",
+      "feature_category": "Point mutation",
+      "n_features": 547,
+      "total_mean_abs_shap": 0.226907,
+      "total_shap_share_pct": 3.19
+    },
+    {
+      "antibiotic": "trimethoprim-sulfamethoxazole",
+      "validation_tier": "primary",
+      "feature_category": "Drug class",
+      "n_features": 26,
+      "total_mean_abs_shap": 3.962959,
+      "total_shap_share_pct": 73.54
+    },
+    {
+      "antibiotic": "trimethoprim-sulfamethoxazole",
+      "validation_tier": "primary",
+      "feature_category": "Acquired AMR gene",
+      "n_features": 241,
+      "total_mean_abs_shap": 0.725353,
+      "total_shap_share_pct": 13.46
+    },
+    {
+      "antibiotic": "trimethoprim-sulfamethoxazole",
+      "validation_tier": "primary",
+      "feature_category": "Gene family",
+      "n_features": 166,
+      "total_mean_abs_shap": 0.470386,
+      "total_shap_share_pct": 8.73
+    },
+    {
+      "antibiotic": "trimethoprim-sulfamethoxazole",
+      "validation_tier": "primary",
+      "feature_category": "Point mutation",
+      "n_features": 547,
+      "total_mean_abs_shap": 0.166282,
+      "total_shap_share_pct": 3.09
+    },
+    {
+      "antibiotic": "trimethoprim-sulfamethoxazole",
+      "validation_tier": "primary",
+      "feature_category": "Intrinsic determinant",
+      "n_features": 10,
+      "total_mean_abs_shap": 0.063664,
+      "total_shap_share_pct": 1.18
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "tracked_count": 99,
+  "untracked_included_count": 328,
+  "total_candidate_files": 427,
+  "expected_repo_payload_bytes": 26267359,
+  "expected_repo_payload_mb": 25.05,
+  "files_over_50mb": [],
+  "files_over_100mb": [],
+  "top_15_largest_files": [
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_experiments/phase3_4_models/ciprofloxacin_E3_RandomForest.joblib",
+      "size_bytes": 5136811,
+      "size_mb": 4.9
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_experiments/phase3_4_models/tetracycline_E4_XGBoost.joblib",
+      "size_bytes": 1523080,
+      "size_mb": 1.45
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_datasets/ml_isolates.tsv",
+      "size_bytes": 1440475,
+      "size_mb": 1.37
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_experiments/phase3_4_models/gentamicin_E1_XGBoost.joblib",
+      "size_bytes": 1339773,
+      "size_mb": 1.28
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_experiments/phase3_3_xai/global_feature_importance.tsv",
+      "size_bytes": 1305533,
+      "size_mb": 1.25
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_experiments/phase3_4_models/meropenem_E4_XGBoost.joblib",
+      "size_bytes": 1297294,
+      "size_mb": 1.24
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_experiments/phase3_4_models/trimethoprim-sulfamethoxazole_E4_XGBoost.joblib",
+      "size_bytes": 1183465,
+      "size_mb": 1.13
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_experiments/phase3_4_models/ceftriaxone_E4_XGBoost.joblib",
+      "size_bytes": 1085591,
+      "size_mb": 1.04
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_experiments/phase3_4_models/amoxicillin-clavulanic_acid_E4_XGBoost.joblib",
+      "size_bytes": 1036023,
+      "size_mb": 0.99
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ecoli_500_v2/amr_detections.tsv",
+      "size_bytes": 866373,
+      "size_mb": 0.83
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ecoli_500/amr_detections.tsv",
+      "size_bytes": 552672,
+      "size_mb": 0.53
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_datasets/harmonized_ast_labels.tsv.gz",
+      "size_bytes": 464481,
+      "size_mb": 0.44
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_experiments/phase3_4_models/ampicillin_E4_LogisticRegression.joblib",
+      "size_bytes": 407249,
+      "size_mb": 0.39
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ecoli_500_v2/isolate_gene_matrix.csv",
+      "size_bytes": 254115,
+      "size_mb": 0.24
+    },
+    {
+      "git_state": "untracked_included",
+      "path": "data/processed/ml_datasets/genomic_features.csv.gz",
+      "size_bytes": 224861,
+      "size_mb": 0.21
+    }
+  ],
+  "excluded_path_checks": {
+    "data/external/ncbi_pathogen_detection/raw/PDG000000004.6500.amr.metadata.full.tsv": {
+      "ignored": true,
+      "rule": ".gitignore:38:data/external/ncbi_pathogen_detection/raw/\tdata/external/ncbi_pathogen_detection/raw/PDG000000004.6500.amr.metadata.full.tsv"
+    },
+    "data/processed/ml_experiments/model_artifacts/dummy.joblib": {
+      "ignored": true,
+      "rule": ".gitignore:39:data/processed/ml_experiments/model_artifacts/\tdata/processed/ml_experiments/model_artifacts/dummy.joblib"
+    },
+    ".env": {
+      "ignored": true,
+      "rule": ".gitignore:23:.env\t.env"
+    },
+    "frontend/.env": {
+      "ignored": true,
+      "rule": ".gitignore:23:.env\tfrontend/.env"
+    },
+    "backup.sql": {
+      "ignored": true,
+      "rule": ".gitignore:34:*.sql\tbackup.sql"
+    },
+    "dump.dump": {
+      "ignored": true,
+      "rule": ".gitignore:35:*.dump\tdump.dump"
+    },
+    "local.sqlite": {
+      "ignored": true,
+      "rule": ".gitignore:32:*.sqlite\tlocal.sqlite"
+    }
+  },
+  "kept_path_checks": {
+    "data/dataset_catalog.json": {
+      "ignored": false,
+      "rule": ""
+    },
+    "data/external/ncbi_pathogen_detection/manifests/source_manifest.json": {
+      "ignored": false,
+      "rule": ""
+    },
+    "data/processed/ml_experiments/phase3_4_models/registry.json": {
+      "ignored": false,
+      "rule": ""
+    },
+    "data/processed/ecoli_500_v2/isolates.csv": {
+      "ignored": false,
+      "rule": ""
+    },
+    "data/processed/ml_datasets/README.md": {
+      "ignored": false,
+      "rule": ""
+    },
+    "data/processed/phase3_3_xai/README.md": {
+      "ignored": false,
+      "rule": ""
+    },
+    "data/processed/phase3_7_3_audit/gitignore_recommendations.md": {
+      "ignored": false,
+      "rule": ""
+    }
+  }
+}

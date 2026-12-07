@@ -1,0 +1,72 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: resistai-backend
+    restart: unless-stopped
+    environment:
+      RESISTAI_ENV: ${RESISTAI_ENV:-production}
+      RESISTAI_LOG_LEVEL: ${RESISTAI_LOG_LEVEL:-INFO}
+      RESISTAI_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-resistai_user}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in .env}@resistai-postgres:5432/${POSTGRES_DB:-resistai}
+      RESISTAI_JWT_SECRET: ${RESISTAI_JWT_SECRET:?RESISTAI_JWT_SECRET must be set in .env}
+      RESISTAI_JWT_ALGORITHM: ${RESISTAI_JWT_ALGORITHM:-HS256}
+      RESISTAI_JWT_EXPIRE_MINUTES: ${RESISTAI_JWT_EXPIRE_MINUTES:-60}
+      RESISTAI_CORS_ORIGINS: ${RESISTAI_CORS_ORIGINS:-http://127.0.0.1:8080,http://localhost:8080}
+      RESISTAI_MODEL_DIR: /app/data/processed/ml_experiments/phase3_4_models
+      RESISTAI_UPLOAD_DIR: /app/data/uploads
+      RESISTAI_MAX_UPLOAD_BYTES: ${RESISTAI_MAX_UPLOAD_BYTES:-10485760}
+    volumes:
+      - resistai_uploads:/app/data/uploads
+      - ./data/processed/ml_experiments/phase3_4_models:/app/data/processed/ml_experiments/phase3_4_models:ro
+      - ./data/processed/ml_experiments/phase3_3_xai:/app/data/processed/ml_experiments/phase3_3_xai:ro
+      - ./data/processed/ecoli_500_v2:/app/data/processed/ecoli_500_v2:ro
+    networks:
+      - resistai_app_net
+      - resistai_pg_net
+    expose:
+      - "8000"
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)\""]
+      interval: 20s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: resistai-frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - resistai_app_net
+    ports:
+      - "127.0.0.1:8080:80"
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:80/ || exit 1"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  resistai_uploads:
+
+networks:
+  resistai_app_net:
+    driver: bridge
+  resistai_pg_net:
+    external: true
+    name: resistai_default

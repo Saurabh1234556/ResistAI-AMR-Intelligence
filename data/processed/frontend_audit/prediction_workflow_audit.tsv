@@ -1,0 +1,7 @@
+check	passed
+meropenem_exploratory_badge	True
+single_isolate_predict_with_shap	True
+csv_export_download	True
+engineered_matrix_batch_upload	True
+amrfinder_annotations_batch_upload	True
+invalid_leakage_csv_rejected_with_error	True

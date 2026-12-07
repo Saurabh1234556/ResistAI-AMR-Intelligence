@@ -1,0 +1,223 @@
+{
+  "is_valid": true,
+  "error_count": 0,
+  "warning_count": 43,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "NON_BINARY_OR_MISSING_LABELS",
+      "message": "3470 AST record(s) have missing/excluded binary_label (ND, Intermediate, Conflicting, or Unresolved).",
+      "affected_count": 3470
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'amoxicillin' has low minority class count (R=61, S=11).",
+      "affected_count": 72
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'benzylpenicillin' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'carbenicillin' has low minority class count (R=1, S=2).",
+      "affected_count": 3
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'cefixime' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'cefotetan' has low minority class count (R=0, S=4).",
+      "affected_count": 4
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'cefovecin' has low minority class count (R=10, S=2).",
+      "affected_count": 12
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'ceftaroline' has low minority class count (R=3, S=6).",
+      "affected_count": 9
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'ceftazidime-avibactam' has low minority class count (R=13, S=116).",
+      "affected_count": 129
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'cefuroxime' has low minority class count (R=11, S=3).",
+      "affected_count": 14
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'cephalexin' has low minority class count (R=27, S=0).",
+      "affected_count": 27
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'clarithromycin' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'clindamycin' has low minority class count (R=5, S=4).",
+      "affected_count": 9
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'daptomycin' has low minority class count (R=1, S=15).",
+      "affected_count": 16
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'delafloxacin' has low minority class count (R=6, S=4).",
+      "affected_count": 10
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'doxycycline' has low minority class count (R=29, S=16).",
+      "affected_count": 45
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'erythromycin' has low minority class count (R=19, S=0).",
+      "affected_count": 19
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'florfenicol' has low minority class count (R=72, S=18).",
+      "affected_count": 90
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'fluconazole' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'fosfomycin' has low minority class count (R=9, S=98).",
+      "affected_count": 107
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'gatifloxacin' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'imipenem-relebactam' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'linezolid' has low minority class count (R=1, S=21).",
+      "affected_count": 22
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'meropenem-vaborbactam' has low minority class count (R=3, S=73).",
+      "affected_count": 76
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'minocycline' has low minority class count (R=11, S=46).",
+      "affected_count": 57
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'moxifloxacin' has low minority class count (R=37, S=19).",
+      "affected_count": 56
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'neomycin' has low minority class count (R=5, S=125).",
+      "affected_count": 130
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'netilmicin' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'ofloxacin' has low minority class count (R=1, S=1).",
+      "affected_count": 2
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'orbifloxacin' has low minority class count (R=11, S=2).",
+      "affected_count": 13
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'oxacillin' has low minority class count (R=9, S=2).",
+      "affected_count": 11
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'oxytetracycline' has low minority class count (R=4, S=7).",
+      "affected_count": 11
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'piperacillin' has low minority class count (R=9, S=1).",
+      "affected_count": 10
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'plazomicin' has low minority class count (R=0, S=5).",
+      "affected_count": 5
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'polymyxin' has low minority class count (R=0, S=4).",
+      "affected_count": 4
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'rifampin' has low minority class count (R=3, S=7).",
+      "affected_count": 10
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'sulbactam' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'teicoplanin' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'temocillin' has low minority class count (R=3, S=336).",
+      "affected_count": 339
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'ticarcillin' has low minority class count (R=29, S=1).",
+      "affected_count": 30
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'tigecycline' has low minority class count (R=9, S=615).",
+      "affected_count": 624
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'vancomycin' has low minority class count (R=2, S=18).",
+      "affected_count": 20
+    },
+    {
+      "code": "CLASS_IMBALANCE",
+      "message": "Antibiotic 'voriconazole' has low minority class count (R=1, S=0).",
+      "affected_count": 1
+    }
+  ]
+}

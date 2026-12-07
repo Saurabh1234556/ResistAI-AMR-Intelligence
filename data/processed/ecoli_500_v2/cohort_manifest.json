@@ -1,0 +1,26 @@
+{
+  "cohort_id": "ecoli_500_v2",
+  "target_sample_count": 500,
+  "actual_sample_count": 500,
+  "selection_method": "Deterministic uniform random sampling without replacement",
+  "random_seed": 42,
+  "inclusion_criteria": [
+    "scientific_name == 'Escherichia coli'",
+    "Usable isolate identifier (target_acc / asm_acc / biosample_acc)",
+    "Unique isolate after deduplication",
+    "Non-empty AMR_genotypes (AMRFinderPlus AMR detections)"
+  ],
+  "exclusion_counts": {
+    "non_ecoli_species": 82561,
+    "shigella_species": 70519,
+    "missing_isolate_identifier": 0,
+    "duplicate_isolate_id": 0,
+    "missing_amr_genotypes": 18
+  },
+  "source_snapshot": "PDG000000004.6500 (complete)",
+  "retrieval_timestamp_utc": "2026-12-06T17:47:41Z",
+  "source_file_checksums": {
+    "PDG000000004.6500.amr.metadata.full.tsv": "dec1e9284fe2fac587fe86f53d062792f0c342007b38e70d1f484804a730395d",
+    "ReferenceGeneCatalog.txt": "396ccc7b02ad9e56219abed6da513648b5f08259878ab3f8fdc3a6558ad55592"
+  }
+}

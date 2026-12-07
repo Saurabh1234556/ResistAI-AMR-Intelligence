@@ -1,0 +1,32 @@
+{
+  "containers": {
+    "resistai-postgres": {
+      "image": "postgres:16",
+      "version": "16.16",
+      "health": "healthy",
+      "port_binding": "127.0.0.1:5432:5432",
+      "network": "resistai_default"
+    },
+    "resistai-backend": {
+      "image": "resistai-backend",
+      "health": "healthy",
+      "internal_port": 8000,
+      "exposed_to_host": false,
+      "non_root_user": "resistai (UID 10001)",
+      "networks": ["resistai_app_net", "resistai_default"]
+    },
+    "resistai-frontend": {
+      "image": "resistai-frontend",
+      "health": "healthy",
+      "port_binding": "127.0.0.1:8080:80",
+      "network": "resistai_app_net"
+    }
+  },
+  "nginx_to_react_http": 200,
+  "nginx_to_api_health_http": 200,
+  "nginx_to_api_docs_http": 200,
+  "backend_image_size_optimization_notes": [
+    "Backend image (~2.01 GB) includes Streamlit/Plotly/Biopython from shared requirements.txt plus Shap/Numba/LLVM and copied data/processed layers.",
+    "Separating requirements-api.txt (excluding Streamlit/Plotly/Dash) and relying solely on read-only bind mounts for data/processed/ can substantially reduce image size in a future optimization pass."
+  ]
+}

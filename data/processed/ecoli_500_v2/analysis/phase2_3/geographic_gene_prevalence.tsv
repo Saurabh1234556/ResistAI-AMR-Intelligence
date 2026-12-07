@@ -1,0 +1,41 @@
+country	gene_symbol	isolate_count	denominator_isolates	prevalence_pct	ci95_low_pct	ci95_high_pct
+USA	sul2	22	178	12.36	8.31	18.0
+USA	tet(A)	30	178	16.85	12.07	23.04
+USA	aph(3'')-Ib	24	178	13.48	9.23	19.28
+USA	aph(6)-Id	24	178	13.48	9.23	19.28
+USA	blaTEM-1	21	178	11.8	7.85	17.36
+USA	sul1	26	178	14.61	10.17	20.54
+USA	mph(A)	20	178	11.24	7.39	16.72
+USA	mrx(A)	20	178	11.24	7.39	16.72
+United Kingdom	sul2	14	67	20.9	12.88	32.07
+United Kingdom	tet(A)	14	67	20.9	12.88	32.07
+United Kingdom	aph(3'')-Ib	12	67	17.91	10.55	28.75
+United Kingdom	aph(6)-Id	12	67	17.91	10.55	28.75
+United Kingdom	blaTEM-1	16	67	23.88	15.27	35.33
+United Kingdom	sul1	10	67	14.93	8.31	25.34
+United Kingdom	mph(A)	8	67	11.94	6.18	21.83
+United Kingdom	mrx(A)	8	67	11.94	6.18	21.83
+France	sul2	6	15	40.0	19.82	64.25
+France	tet(A)	5	15	33.33	15.18	58.29
+France	aph(3'')-Ib	5	15	33.33	15.18	58.29
+France	aph(6)-Id	5	15	33.33	15.18	58.29
+France	blaTEM-1	6	15	40.0	19.82	64.25
+France	sul1	3	15	20.0	7.05	45.19
+France	mph(A)	3	15	20.0	7.05	45.19
+France	mrx(A)	3	15	20.0	7.05	45.19
+China	sul2	12	15	80.0	54.81	92.95
+China	tet(A)	12	15	80.0	54.81	92.95
+China	aph(3'')-Ib	10	15	66.67	41.71	84.82
+China	aph(6)-Id	10	15	66.67	41.71	84.82
+China	blaTEM-1	4	15	26.67	10.9	51.95
+China	sul1	5	15	33.33	15.18	58.29
+China	mph(A)	5	15	33.33	15.18	58.29
+China	mrx(A)	5	15	33.33	15.18	58.29
+Canada	sul2	4	15	26.67	10.9	51.95
+Canada	tet(A)	4	15	26.67	10.9	51.95
+Canada	aph(3'')-Ib	3	15	20.0	7.05	45.19
+Canada	aph(6)-Id	3	15	20.0	7.05	45.19
+Canada	blaTEM-1	1	15	6.67	1.19	29.82
+Canada	sul1	3	15	20.0	7.05	45.19
+Canada	mph(A)	1	15	6.67	1.19	29.82
+Canada	mrx(A)	1	15	6.67	1.19	29.82

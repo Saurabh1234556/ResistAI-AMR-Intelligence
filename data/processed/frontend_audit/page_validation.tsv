@@ -1,0 +1,12 @@
+page_label	rendered	has_disclaimer	text_length
+Overview Dashboard	True	True	766
+ML Resistance Prediction	True	True	1004
+Explainable AI (SHAP)	True	True	8556
+Gene Explorer	True	True	16624
+Resistance Profiles	True	True	767
+Upload Analysis	True	True	609
+Species Comparison	True	True	210
+Co-occurrence Network	True	True	4530
+Genomic Surveillance	True	True	431
+Research Reports	True	True	5449
+API / Model Info	True	True	1729

@@ -1,0 +1,9 @@
+antibiotic	validation_tier	feature_block	model_name	grouping_controlled	n_folds	n_pairs	top10_jaccard_mean	top10_jaccard_min	top20_jaccard_mean	top20_jaccard_min	spearman_rho_mean	spearman_rho_min
+ciprofloxacin	primary	E3	RandomForest	True	5	10	0.641	0.5385	0.7945	0.7391	0.7267	0.6305
+ampicillin	primary	E4	LogisticRegression	True	5	10	0.5481	0.4286	0.5165	0.4286	0.6739	0.5869
+gentamicin	primary	E1	XGBoost	True	5	10	0.7112	0.4286	0.6251	0.4286	0.7868	0.7406
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	True	5	10	0.43	0.3333	0.406	0.3333	0.7614	0.7336
+tetracycline	primary	E4	XGBoost	True	5	10	0.3919	0.3333	0.4364	0.2903	0.786	0.734
+ceftriaxone	primary	E4	XGBoost	True	5	10	0.4425	0.3333	0.4325	0.2903	0.7779	0.7279
+amoxicillin-clavulanic acid	primary	E4	XGBoost	True	5	10	0.5195	0.3333	0.4532	0.3333	0.7235	0.6587
+meropenem	exploratory_only	E4	XGBoost	True	5	10	0.3896	0.25	0.4637	0.3333	0.7556	0.7064

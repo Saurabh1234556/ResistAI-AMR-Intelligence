@@ -1,0 +1,55 @@
+path	git_status	classification	recommendation
+.gitignore	M	Configuration	commit
+README.md	M	Documentation	commit
+data/dataset_catalog.json	M	Configuration	commit
+requirements.txt	M	Configuration	commit
+src/analytics/cooccurrence.py	M	Application source	commit
+src/api/main.py	M	Application source	commit
+src/api/routes/predictions.py	M	Application source	commit
+src/data_loader.py	M	Application source	commit
+src/reporting/report_generator.py	M	Application source	commit
+src/schema.py	M	Application source	commit
+.dockerignore	??	Configuration	commit
+.env.example	??	Configuration	commit
+Dockerfile.backend	??	Configuration	commit
+alembic.ini	??	Configuration	commit
+alembic/	??	Configuration	commit
+data/external/	??	Raw scientific data	ignore
+data/processed/	??	Processed scientific data	explicit_decision
+docker-compose.app.yml	??	Configuration	commit
+docker-compose.postgres.yml	??	Configuration	commit
+docs/DATABASE_ARCHITECTURE.md	??	Documentation	commit
+docs/DATABASE_SETUP.md	??	Documentation	commit
+docs/DOCKER_ARCHITECTURE.md	??	Documentation	commit
+docs/DOCKER_OPTIMIZATION_AUDIT.md	??	Documentation	commit
+docs/FRONTEND_INTEGRATION_AUDIT.md	??	Documentation	commit
+docs/POSTGRESQL_INTEGRATION_AUDIT.md	??	Documentation	commit
+frontend/	??	Application source	commit
+requirements-api.txt	??	Configuration	commit
+src/acquisition/	??	Application source	commit
+src/analytics/biological_interpretation.py	??	Application source	commit
+src/analytics/gene_diversity.py	??	Application source	commit
+src/analytics/population_structure.py	??	Application source	commit
+src/api/routes/analyses.py	??	Application source	commit
+src/api/routes/auth.py	??	Application source	commit
+src/api/routes/datasets.py	??	Application source	commit
+src/api/routes/projects.py	??	Application source	commit
+src/auth/	??	Application source	commit
+src/db/	??	Application source	commit
+src/ml/__init__.py	??	Application source	commit
+src/ml/ast_harmonization.py	??	Application source	commit
+src/ml/benchmark.py	??	Application source	commit
+src/ml/config.py	??	Application source	commit
+src/ml/dataset_manager.py	??	Application source	commit
+src/ml/evaluation.py	??	Application source	commit
+src/ml/experiment_tracker.py	??	Application source	commit
+src/ml/explainability/	??	Application source	commit
+src/ml/features.py	??	Application source	commit
+src/ml/model_registry.py	??	Application source	commit
+src/ml/preprocessing.py	??	Application source	commit
+src/ml/splitting.py	??	Application source	commit
+src/ml/trainers.py	??	Application source	commit
+src/ml/validation.py	??	Application source	commit
+src/ml/validation_audit.py	??	Application source	commit
+tests/test_phase3_6_1_postgres_integration.py	??	Tests	commit
+tests/test_phase3_6_database_and_auth.py	??	Tests	commit

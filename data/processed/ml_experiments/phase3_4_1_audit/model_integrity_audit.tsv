@@ -1,0 +1,9 @@
+antibiotic	validation_tier	model_algorithm	feature_block	n_features	sha256_verified	classes_order	use_calibrated	default_threshold	model_version
+ciprofloxacin	primary	RandomForest	E3	788	True	[np.int64(0), np.int64(1)]	False	0.5	3.2.1-v1
+ampicillin	primary	LogisticRegression	E4	990	True	[np.int64(0), np.int64(1)]	True	0.5	3.2.1-v1
+gentamicin	primary	XGBoost	E1	241	True	[np.int64(0), np.int64(1)]	True	0.5	3.2.1-v1
+trimethoprim-sulfamethoxazole	primary	XGBoost	E4	990	True	[np.int64(0), np.int64(1)]	True	0.5	3.2.1-v1
+tetracycline	primary	XGBoost	E4	990	True	[np.int64(0), np.int64(1)]	True	0.5	3.2.1-v1
+ceftriaxone	primary	XGBoost	E4	990	True	[np.int64(0), np.int64(1)]	True	0.5	3.2.1-v1
+amoxicillin-clavulanic acid	primary	XGBoost	E4	990	True	[np.int64(0), np.int64(1)]	True	0.5	3.2.1-v1
+meropenem	exploratory_only	XGBoost	E4	990	True	[np.int64(0), np.int64(1)]	True	0.5	3.2.1-v1

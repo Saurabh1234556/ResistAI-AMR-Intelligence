@@ -1,0 +1,9 @@
+antibiotic	train_n	train_R	train_S	train_bioprojects	test_n	test_R	test_S	test_bioprojects	bioproject_overlap	isolate_overlap
+ciprofloxacin	6231	1193	5038	57	1721	313	1408	4	0	0
+ampicillin	5957	2995	2962	53	2070	891	1179	1	0	0
+gentamicin	5025	951	4074	61	2600	326	2274	1	0	0
+trimethoprim-sulfamethoxazole	5480	1135	4345	50	2074	433	1641	1	0	0
+tetracycline	6139	2593	3546	46	1126	517	609	1	0	0
+ceftriaxone	5025	1397	3628	32	2193	259	1934	15	0	0
+amoxicillin-clavulanic acid	4733	837	3896	24	1904	121	1783	9	0	0
+meropenem	4319	84	4235	47	2110	20	2090	7	0	0

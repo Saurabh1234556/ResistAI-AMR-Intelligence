@@ -1,0 +1,11 @@
+{
+  "total_isolates_scanned": 10779,
+  "isolates_with_ast_string": 10779,
+  "raw_token_count": 167886,
+  "conflicting_isolate_drug_pairs": 8,
+  "duplicate_identical_isolate_drug_pairs": 0,
+  "nd_or_missing_records": 36445,
+  "intermediate_records": 2497,
+  "usable_binary_rs_records": 128905,
+  "intermediate_policy": "exclude"
+}

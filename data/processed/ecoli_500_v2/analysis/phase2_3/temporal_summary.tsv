@@ -1,0 +1,6 @@
+time_bin	isolate_count	isolates_with_acquired	median_acquired_richness	mean_acquired_richness	pct_with_acquired	eligible_for_comparison
+2022-2026	126	65	1.0	3.8	51.59	True
+2019-2021	116	61	1.0	3.98	52.59	True
+2016-2018	92	62	3.0	4.7	67.39	True
+1980-2015	84	48	2.5	3.67	57.14	True
+Missing	82	58	4.0	4.62	70.73	False

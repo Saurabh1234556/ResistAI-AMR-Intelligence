@@ -1,0 +1,7 @@
+check_id	status	details
+no_phenotype_columns_in_features	PASS	Checked 990 feature columns; 0 phenotype-derived columns found.
+no_metadata_or_study_ids_in_E1_to_E6	PASS	Found 0 metadata/ID columns across E1-E6.
+unique_isolate_records	PASS	ml_isolates duplicate sample_id=0, genomic_features duplicate index=0.
+consistent_repeated_ast_handling	PASS	Duplicate (isolate_id, antibiotic) rows across 8 target drugs=0; Conflicting/Intermediate/ND excluded from binary_label.
+amrfinder_class_annotation_boundary	PASS_WITH_NOTE	26 cls__* features encode AMRFinderPlus determinant-to-drug-class mappings (genotype-derived, not AST-derived). Raw gene/mutation blocks (E1-E3) exclude cls__* and fam__*.
+training_only_preprocessing_and_calibration	PASS	SimpleImputer, StandardScaler, GridSearchCV, and CalibratedClassifierCV(sigmoid) are fitted strictly on training partitions.

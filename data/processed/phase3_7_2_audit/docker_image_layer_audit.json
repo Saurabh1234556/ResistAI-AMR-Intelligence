@@ -1,0 +1,33 @@
+{
+  "current_backend_image_size": "2.01 GB",
+  "current_frontend_image_size": "74.7 MB",
+  "current_backend_memory": "~491.5 MiB / 2 GiB",
+  "copied_project_assets_mb": {
+    "src": 1.5,
+    "phase3_4_models": 13.0,
+    "phase3_3_xai": 4.3,
+    "ecoli_500_v2": 2.7,
+    "docs": 0.1,
+    "alembic": 0.05,
+    "published_and_demo": 0.09
+  },
+  "largest_python_packages_mb_in_env": {
+    "nvidia_nccl_cu13": 242.0,
+    "llvmlite_shap_numba": 173.0,
+    "pyarrow_streamlit_dep": 153.0,
+    "scipy": 109.0,
+    "xgboost": 85.0,
+    "pandas": 73.0,
+    "plotly": 68.0,
+    "scikit_learn": 49.0,
+    "numpy": 42.0,
+    "streamlit": 35.0,
+    "matplotlib": 35.0,
+    "numba_shap_dep": 33.0,
+    "pydeck_streamlit_dep": 23.0,
+    "biopython": 21.0,
+    "networkx": 18.0,
+    "altair_streamlit_dep": 9.7
+  },
+  "root_cause_of_2gb_image": "98%+ of the 2.01 GB image is Python packages: (1) xgboost pulls 242 MB nvidia-nccl-cu13 CUDA libraries onto a CPU-only container; (2) shared requirements.txt installs Streamlit + pyarrow + plotly + pydeck + altair + tornado (~293 MB) and biopython + openpyxl (~24 MB) which FastAPI never imports."
+}

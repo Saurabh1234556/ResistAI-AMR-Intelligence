@@ -1,0 +1,233 @@
+antibiotic	validation_tier	feature_block	model_name	case_type	isolate_id	true_ast_label	pred_label	prob_uncalibrated	prob_calibrated	shap_base_value	feature_rank	feature_name	feature_category	raw_symbol	feature_value	shap_value	abs_shap_value	direction
+ciprofloxacin	primary	E3	RandomForest	Representative_TP_Resistant	PDT002991481.1	1	1	0.9877	0.9798	0.5	1	mut__gyrA_D87N	Point mutation	gyrA_D87N	1.0	0.071384	0.071384	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_TP_Resistant	PDT002991481.1	1	1	0.9877	0.9798	0.5	2	mut__parC_S80I	Point mutation	parC_S80I	1.0	0.064399	0.064399	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_TP_Resistant	PDT002991481.1	1	1	0.9877	0.9798	0.5	3	mut__gyrA_S83L	Point mutation	gyrA_S83L	1.0	0.064249	0.064249	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_TP_Resistant	PDT002991481.1	1	1	0.9877	0.9798	0.5	4	acq__blaCTX-M-15	Acquired AMR gene	blaCTX-M-15	1.0	0.044368	0.044368	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_TP_Resistant	PDT002991481.1	1	1	0.9877	0.9798	0.5	5	acq__mph(A)	Acquired AMR gene	mph(A)	1.0	0.027862	0.027862	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_TP_Resistant	PDT002991481.1	1	1	0.9877	0.9798	0.5	6	acq__aac(6')-Ib-cr5	Acquired AMR gene	aac(6')-Ib-cr5	1.0	0.026567	0.026567	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_TP_Resistant	PDT002991481.1	1	1	0.9877	0.9798	0.5	7	mut__parC_E84V	Point mutation	parC_E84V	1.0	0.026048	0.026048	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_TP_Resistant	PDT002991481.1	1	1	0.9877	0.9798	0.5	8	acq__aac(3)-IIe	Acquired AMR gene	aac(3)-IIe	1.0	0.024335	0.024335	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_TN_Susceptible	PDT002431643.1	0	0	0.0367	0.0036	0.5	1	mut__gyrA_S83L	Point mutation	gyrA_S83L	0.0	-0.070327	0.070327	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_TN_Susceptible	PDT002431643.1	0	0	0.0367	0.0036	0.5	2	mut__parC_S80I	Point mutation	parC_S80I	0.0	-0.069076	0.069076	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_TN_Susceptible	PDT002431643.1	0	0	0.0367	0.0036	0.5	3	mut__gyrA_D87N	Point mutation	gyrA_D87N	0.0	-0.066183	0.066183	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_TN_Susceptible	PDT002431643.1	0	0	0.0367	0.0036	0.5	4	mut__parC_E84V	Point mutation	parC_E84V	0.0	-0.019036	0.019036	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_TN_Susceptible	PDT002431643.1	0	0	0.0367	0.0036	0.5	5	acq__mph(A)	Acquired AMR gene	mph(A)	0.0	-0.017789	0.017789	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_TN_Susceptible	PDT002431643.1	0	0	0.0367	0.0036	0.5	6	mut__uhpT_E350Q	Point mutation	uhpT_E350Q	0.0	-0.016217	0.016217	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_TN_Susceptible	PDT002431643.1	0	0	0.0367	0.0036	0.5	7	acq__blaCTX-M-15	Acquired AMR gene	blaCTX-M-15	0.0	-0.015331	0.015331	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_TN_Susceptible	PDT002431643.1	0	0	0.0367	0.0036	0.5	8	mut__parE_D475E	Point mutation	parE_D475E	1.0	-0.013798	0.013798	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_FN_MissedResistant	PDT001467278.1	1	0	0.1832	0.0126	0.5	1	mut__parC_S80I	Point mutation	parC_S80I	0.0	-0.078712	0.078712	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_FN_MissedResistant	PDT001467278.1	1	0	0.1832	0.0126	0.5	2	mut__gyrA_S83L	Point mutation	gyrA_S83L	0.0	-0.074927	0.074927	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_FN_MissedResistant	PDT001467278.1	1	0	0.1832	0.0126	0.5	3	mut__gyrA_D87N	Point mutation	gyrA_D87N	0.0	-0.073496	0.073496	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_FN_MissedResistant	PDT001467278.1	1	0	0.1832	0.0126	0.5	4	mut__soxS_A12S	Point mutation	soxS_A12S	1.0	0.026402	0.026402	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_FN_MissedResistant	PDT001467278.1	1	0	0.1832	0.0126	0.5	5	acq__dfrA1	Acquired AMR gene	dfrA1	1.0	0.020163	0.020163	toward_resistant
+ciprofloxacin	primary	E3	RandomForest	Representative_FN_MissedResistant	PDT001467278.1	1	0	0.1832	0.0126	0.5	6	acq__mph(A)	Acquired AMR gene	mph(A)	0.0	-0.017179	0.017179	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_FN_MissedResistant	PDT001467278.1	1	0	0.1832	0.0126	0.5	7	acq__blaCTX-M-15	Acquired AMR gene	blaCTX-M-15	0.0	-0.017028	0.017028	toward_susceptible
+ciprofloxacin	primary	E3	RandomForest	Representative_FN_MissedResistant	PDT001467278.1	1	0	0.1832	0.0126	0.5	8	acq__sul2	Acquired AMR gene	sul2	1.0	0.016752	0.016752	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_TP_Resistant	PDT001467120.1	1	1	1.0	1.0	0.439929	1	acq__blaTEM-1	Acquired AMR gene	blaTEM-1	1.0	3.093071	3.093071	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_TP_Resistant	PDT001467120.1	1	1	1.0	1.0	0.439929	2	fam__blaTEM	Gene family	blaTEM	1.0	2.653388	2.653388	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_TP_Resistant	PDT001467120.1	1	1	1.0	1.0	0.439929	3	fam__blaCTX-M	Gene family	blaCTX-M	1.0	2.467418	2.467418	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_TP_Resistant	PDT001467120.1	1	1	1.0	1.0	0.439929	4	acq__blaOXA-1	Acquired AMR gene	blaOXA-1	1.0	2.415217	2.415217	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_TP_Resistant	PDT001467120.1	1	1	1.0	1.0	0.439929	5	fam__blaOXA	Gene family	blaOXA	1.0	2.230224	2.230224	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_TP_Resistant	PDT001467120.1	1	1	1.0	1.0	0.439929	6	acq__blaCTX-M-15	Acquired AMR gene	blaCTX-M-15	1.0	1.763701	1.763701	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_TP_Resistant	PDT001467120.1	1	1	1.0	1.0	0.439929	7	mut__parE_S458A	Point mutation	parE_S458A	1.0	0.560355	0.560355	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_TP_Resistant	PDT001467120.1	1	1	1.0	1.0	0.439929	8	acq__dfrA14	Acquired AMR gene	dfrA14	1.0	0.403165	0.403165	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_TN_Susceptible	PDT000898575.1	0	0	0.0018	0.0089	0.439929	1	fam__bleO	Gene family	bleO	1.0	-1.573147	1.573147	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_TN_Susceptible	PDT000898575.1	0	0	0.0018	0.0089	0.439929	2	acq__bleO	Acquired AMR gene	bleO	1.0	-1.573147	1.573147	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_TN_Susceptible	PDT000898575.1	0	0	0.0018	0.0089	0.439929	3	acq__blaTEM-1	Acquired AMR gene	blaTEM-1	0.0	-0.923904	0.923904	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_TN_Susceptible	PDT000898575.1	0	0	0.0018	0.0089	0.439929	4	fam__blaTEM	Gene family	blaTEM	0.0	-0.837912	0.837912	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_TN_Susceptible	PDT000898575.1	0	0	0.0018	0.0089	0.439929	5	fam__mef(B)	Gene family	mef(B)	1.0	-0.805777	0.805777	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_TN_Susceptible	PDT000898575.1	0	0	0.0018	0.0089	0.439929	6	acq__mef(B)	Acquired AMR gene	mef(B)	1.0	-0.805777	0.805777	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_TN_Susceptible	PDT000898575.1	0	0	0.0018	0.0089	0.439929	7	fam__blaCTX-M	Gene family	blaCTX-M	0.0	-0.578777	0.578777	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_TN_Susceptible	PDT000898575.1	0	0	0.0018	0.0089	0.439929	8	acq__sul3	Acquired AMR gene	sul3	1.0	0.459649	0.459649	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_FN_MissedResistant	PDT000921363.1	1	0	0.0072	0.019	0.439929	1	acq__blaTEM-1	Acquired AMR gene	blaTEM-1	0.0	-0.923904	0.923904	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FN_MissedResistant	PDT000921363.1	1	0	0.0072	0.019	0.439929	2	fam__blaTEM	Gene family	blaTEM	0.0	-0.837912	0.837912	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FN_MissedResistant	PDT000921363.1	1	0	0.0072	0.019	0.439929	3	fam__blaCTX-M	Gene family	blaCTX-M	0.0	-0.578777	0.578777	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FN_MissedResistant	PDT000921363.1	1	0	0.0072	0.019	0.439929	4	acq__dfrA17	Acquired AMR gene	dfrA17	1.0	-0.351455	0.351455	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FN_MissedResistant	PDT000921363.1	1	0	0.0072	0.019	0.439929	5	fam__dfrA17	Gene family	dfrA17	1.0	-0.351455	0.351455	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FN_MissedResistant	PDT000921363.1	1	0	0.0072	0.019	0.439929	6	acq__blaCTX-M-15	Acquired AMR gene	blaCTX-M-15	0.0	-0.263542	0.263542	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FN_MissedResistant	PDT000921363.1	1	0	0.0072	0.019	0.439929	7	acq__blaCTX-M-27	Acquired AMR gene	blaCTX-M-27	0.0	-0.218579	0.218579	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FN_MissedResistant	PDT000921363.1	1	0	0.0072	0.019	0.439929	8	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	1.0	-0.163726	0.163726	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FP_FalseResistant	PDT002430778.1	0	1	0.987	0.9602	0.439929	1	mut__ampC_C-42T	Point mutation	ampC_C-42T	1.0	4.299002	4.299002	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_FP_FalseResistant	PDT002430778.1	0	1	0.987	0.9602	0.439929	2	fam__ampC	Gene family	ampC	1.0	4.03437	4.03437	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_FP_FalseResistant	PDT002430778.1	0	1	0.987	0.9602	0.439929	3	mut__nfsA_W77Ter	Point mutation	nfsA_W77Ter	1.0	1.144367	1.144367	toward_resistant
+ampicillin	primary	E4	LogisticRegression	Representative_FP_FalseResistant	PDT002430778.1	0	1	0.987	0.9602	0.439929	4	acq__blaTEM-1	Acquired AMR gene	blaTEM-1	0.0	-0.923904	0.923904	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FP_FalseResistant	PDT002430778.1	0	1	0.987	0.9602	0.439929	5	fam__blaTEM	Gene family	blaTEM	0.0	-0.837912	0.837912	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FP_FalseResistant	PDT002430778.1	0	1	0.987	0.9602	0.439929	6	fam__blaCTX-M	Gene family	blaCTX-M	0.0	-0.578777	0.578777	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FP_FalseResistant	PDT002430778.1	0	1	0.987	0.9602	0.439929	7	fam__nfsA	Gene family	nfsA	1.0	-0.565504	0.565504	toward_susceptible
+ampicillin	primary	E4	LogisticRegression	Representative_FP_FalseResistant	PDT002430778.1	0	1	0.987	0.9602	0.439929	8	cls__NITROFURAN	Drug class	NITROFURAN	1.0	-0.52795	0.52795	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TP_Resistant	PDT001466971.1	1	1	0.9964	0.9688	0.024445	1	acq__aac(3)-VIa	Acquired AMR gene	aac(3)-VIa	1.0	3.408362	3.408362	toward_resistant
+gentamicin	primary	E1	XGBoost	Representative_TP_Resistant	PDT001466971.1	1	1	0.9964	0.9688	0.024445	2	acq__sul1	Acquired AMR gene	sul1	1.0	1.44596	1.44596	toward_resistant
+gentamicin	primary	E1	XGBoost	Representative_TP_Resistant	PDT001466971.1	1	1	0.9964	0.9688	0.024445	3	acq__aadA1	Acquired AMR gene	aadA1	1.0	0.786697	0.786697	toward_resistant
+gentamicin	primary	E1	XGBoost	Representative_TP_Resistant	PDT001466971.1	1	1	0.9964	0.9688	0.024445	4	acq__sul2	Acquired AMR gene	sul2	1.0	0.361083	0.361083	toward_resistant
+gentamicin	primary	E1	XGBoost	Representative_TP_Resistant	PDT001466971.1	1	1	0.9964	0.9688	0.024445	5	acq__aac(3)-IId	Acquired AMR gene	aac(3)-IId	0.0	-0.257419	0.257419	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TP_Resistant	PDT001466971.1	1	1	0.9964	0.9688	0.024445	6	acq__aac(3)-IIe	Acquired AMR gene	aac(3)-IIe	0.0	-0.217256	0.217256	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TP_Resistant	PDT001466971.1	1	1	0.9964	0.9688	0.024445	7	acq__aac(3)-IVa	Acquired AMR gene	aac(3)-IVa	0.0	-0.057673	0.057673	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TP_Resistant	PDT001466971.1	1	1	0.9964	0.9688	0.024445	8	acq__dfrA1	Acquired AMR gene	dfrA1	0.0	0.057329	0.057329	toward_resistant
+gentamicin	primary	E1	XGBoost	Representative_TN_Susceptible	PDT001467167.1	0	0	0.012	0.0097	0.024445	1	acq__sul1	Acquired AMR gene	sul1	0.0	-1.312699	1.312699	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TN_Susceptible	PDT001467167.1	0	0	0.012	0.0097	0.024445	2	acq__aac(3)-VIa	Acquired AMR gene	aac(3)-VIa	0.0	-0.629585	0.629585	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TN_Susceptible	PDT001467167.1	0	0	0.012	0.0097	0.024445	3	acq__aac(3)-IId	Acquired AMR gene	aac(3)-IId	0.0	-0.599928	0.599928	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TN_Susceptible	PDT001467167.1	0	0	0.012	0.0097	0.024445	4	acq__aac(3)-IIe	Acquired AMR gene	aac(3)-IIe	0.0	-0.452222	0.452222	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TN_Susceptible	PDT001467167.1	0	0	0.012	0.0097	0.024445	5	acq__qnrS1	Acquired AMR gene	qnrS1	1.0	-0.347563	0.347563	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TN_Susceptible	PDT001467167.1	0	0	0.012	0.0097	0.024445	6	acq__aadA1	Acquired AMR gene	aadA1	0.0	-0.245834	0.245834	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TN_Susceptible	PDT001467167.1	0	0	0.012	0.0097	0.024445	7	acq__aac(3)-IVa	Acquired AMR gene	aac(3)-IVa	0.0	-0.182347	0.182347	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_TN_Susceptible	PDT001467167.1	0	0	0.012	0.0097	0.024445	8	acq__sul2	Acquired AMR gene	sul2	0.0	-0.140959	0.140959	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FN_MissedResistant	PDT001467252.1	1	0	0.0162	0.0099	0.024445	1	acq__sul1	Acquired AMR gene	sul1	0.0	-1.296782	1.296782	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FN_MissedResistant	PDT001467252.1	1	0	0.0162	0.0099	0.024445	2	acq__aac(3)-VIa	Acquired AMR gene	aac(3)-VIa	0.0	-0.636653	0.636653	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FN_MissedResistant	PDT001467252.1	1	0	0.0162	0.0099	0.024445	3	acq__aac(3)-IId	Acquired AMR gene	aac(3)-IId	0.0	-0.612537	0.612537	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FN_MissedResistant	PDT001467252.1	1	0	0.0162	0.0099	0.024445	4	acq__aac(3)-IIe	Acquired AMR gene	aac(3)-IIe	0.0	-0.450174	0.450174	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FN_MissedResistant	PDT001467252.1	1	0	0.0162	0.0099	0.024445	5	acq__aadA1	Acquired AMR gene	aadA1	0.0	-0.264911	0.264911	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FN_MissedResistant	PDT001467252.1	1	0	0.0162	0.0099	0.024445	6	acq__aac(3)-IVa	Acquired AMR gene	aac(3)-IVa	0.0	-0.199155	0.199155	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FN_MissedResistant	PDT001467252.1	1	0	0.0162	0.0099	0.024445	7	acq__sul2	Acquired AMR gene	sul2	0.0	-0.171379	0.171379	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FN_MissedResistant	PDT001467252.1	1	0	0.0162	0.0099	0.024445	8	acq__blaCMY	Acquired AMR gene	blaCMY	0.0	-0.07615	0.07615	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FP_FalseResistant	PDT000543139.1	0	1	0.9969	0.9641	0.024445	1	acq__aac(3)-IIe	Acquired AMR gene	aac(3)-IIe	1.0	4.574159	4.574159	toward_resistant
+gentamicin	primary	E1	XGBoost	Representative_FP_FalseResistant	PDT000543139.1	0	1	0.9969	0.9641	0.024445	2	acq__catA2	Acquired AMR gene	catA2	1.0	1.440951	1.440951	toward_resistant
+gentamicin	primary	E1	XGBoost	Representative_FP_FalseResistant	PDT000543139.1	0	1	0.9969	0.9641	0.024445	3	acq__aadA1	Acquired AMR gene	aadA1	1.0	0.680279	0.680279	toward_resistant
+gentamicin	primary	E1	XGBoost	Representative_FP_FalseResistant	PDT000543139.1	0	1	0.9969	0.9641	0.024445	4	acq__sul1	Acquired AMR gene	sul1	0.0	-0.660463	0.660463	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FP_FalseResistant	PDT000543139.1	0	1	0.9969	0.9641	0.024445	5	acq__dfrA14	Acquired AMR gene	dfrA14	1.0	0.408337	0.408337	toward_resistant
+gentamicin	primary	E1	XGBoost	Representative_FP_FalseResistant	PDT000543139.1	0	1	0.9969	0.9641	0.024445	6	acq__estX-3	Acquired AMR gene	estX-3	1.0	-0.357772	0.357772	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FP_FalseResistant	PDT000543139.1	0	1	0.9969	0.9641	0.024445	7	acq__aac(3)-VIa	Acquired AMR gene	aac(3)-VIa	0.0	-0.322013	0.322013	toward_susceptible
+gentamicin	primary	E1	XGBoost	Representative_FP_FalseResistant	PDT000543139.1	0	1	0.9969	0.9641	0.024445	8	acq__aac(3)-IId	Acquired AMR gene	aac(3)-IId	0.0	-0.22907	0.22907	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TP_Resistant	PDT000267155.1	1	1	0.9952	0.957	0.009851	1	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	1.0	3.150859	3.150859	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TP_Resistant	PDT000267155.1	1	1	0.9952	0.957	0.009851	2	cls__SULFONAMIDE	Drug class	SULFONAMIDE	1.0	0.468668	0.468668	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TP_Resistant	PDT000267155.1	1	1	0.9952	0.957	0.009851	3	acq__blaOXA-1	Acquired AMR gene	blaOXA-1	1.0	0.328621	0.328621	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TP_Resistant	PDT000267155.1	1	1	0.9952	0.957	0.009851	4	acq__sul1	Acquired AMR gene	sul1	1.0	0.282181	0.282181	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TP_Resistant	PDT000267155.1	1	1	0.9952	0.957	0.009851	5	fam__parC	Gene family	parC	1.0	0.274613	0.274613	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TP_Resistant	PDT000267155.1	1	1	0.9952	0.957	0.009851	6	acq__sul2	Acquired AMR gene	sul2	1.0	0.232247	0.232247	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TP_Resistant	PDT000267155.1	1	1	0.9952	0.957	0.009851	7	fam__blaOXA	Gene family	blaOXA	1.0	0.173217	0.173217	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TP_Resistant	PDT000267155.1	1	1	0.9952	0.957	0.009851	8	acq__blaCTX-M-15	Acquired AMR gene	blaCTX-M-15	1.0	0.168883	0.168883	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TN_Susceptible	PDT002441707.1	0	0	0.0062	0.0116	0.009851	1	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	0.0	-2.385258	2.385258	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TN_Susceptible	PDT002441707.1	0	0	0.0062	0.0116	0.009851	2	cls__SULFONAMIDE	Drug class	SULFONAMIDE	0.0	-0.854534	0.854534	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TN_Susceptible	PDT002441707.1	0	0	0.0062	0.0116	0.009851	3	mut__cirA_Q56Ter	Point mutation	cirA_Q56Ter	1.0	-0.757202	0.757202	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TN_Susceptible	PDT002441707.1	0	0	0.0062	0.0116	0.009851	4	fam__parC	Gene family	parC	0.0	-0.272255	0.272255	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TN_Susceptible	PDT002441707.1	0	0	0.0062	0.0116	0.009851	5	acq__sul2	Acquired AMR gene	sul2	0.0	-0.123651	0.123651	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TN_Susceptible	PDT002441707.1	0	0	0.0062	0.0116	0.009851	6	fam__cirA	Gene family	cirA	1.0	-0.089867	0.089867	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TN_Susceptible	PDT002441707.1	0	0	0.0062	0.0116	0.009851	7	cls__AMINOGLYCOSIDE	Drug class	AMINOGLYCOSIDE	0.0	-0.081964	0.081964	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_TN_Susceptible	PDT002441707.1	0	0	0.0062	0.0116	0.009851	8	cls__QUINOLONE	Drug class	QUINOLONE	0.0	-0.069556	0.069556	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT002430802.1	1	0	0.0109	0.0119	0.009851	1	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	0.0	-2.413286	2.413286	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT002430802.1	1	0	0.0109	0.0119	0.009851	2	cls__SULFONAMIDE	Drug class	SULFONAMIDE	0.0	-0.894055	0.894055	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT002430802.1	1	0	0.0109	0.0119	0.009851	3	fam__parC	Gene family	parC	0.0	-0.288744	0.288744	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT002430802.1	1	0	0.0109	0.0119	0.009851	4	acq__aph(3'')-Ib	Acquired AMR gene	aph(3'')-Ib	1.0	-0.16316	0.16316	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT002430802.1	1	0	0.0109	0.0119	0.009851	5	acq__sul2	Acquired AMR gene	sul2	0.0	-0.14023	0.14023	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT002430802.1	1	0	0.0109	0.0119	0.009851	6	cls__QUINOLONE	Drug class	QUINOLONE	0.0	-0.085599	0.085599	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT002430802.1	1	0	0.0109	0.0119	0.009851	7	acq__sul1	Acquired AMR gene	sul1	0.0	-0.081616	0.081616	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT002430802.1	1	0	0.0109	0.0119	0.009851	8	fam__cirA	Gene family	cirA	1.0	-0.077272	0.077272	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT002431200.1	0	1	0.9858	0.9524	0.009851	1	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	1.0	3.966745	3.966745	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT002431200.1	0	1	0.9858	0.9524	0.009851	2	cls__SULFONAMIDE	Drug class	SULFONAMIDE	1.0	0.479326	0.479326	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT002431200.1	0	1	0.9858	0.9524	0.009851	3	acq__sul1	Acquired AMR gene	sul1	1.0	0.22902	0.22902	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT002431200.1	0	1	0.9858	0.9524	0.009851	4	acq__sul2	Acquired AMR gene	sul2	0.0	-0.174942	0.174942	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT002431200.1	0	1	0.9858	0.9524	0.009851	5	fam__parC	Gene family	parC	0.0	-0.106579	0.106579	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT002431200.1	0	1	0.9858	0.9524	0.009851	6	acq__blaDHA-1	Acquired AMR gene	blaDHA-1	0.0	0.036913	0.036913	toward_resistant
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT002431200.1	0	1	0.9858	0.9524	0.009851	7	mut__cyaA_S352T	Point mutation	cyaA_S352T	0.0	-0.034807	0.034807	toward_susceptible
+trimethoprim-sulfamethoxazole	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT002431200.1	0	1	0.9858	0.9524	0.009851	8	cls__MULTIDRUG	Drug class	MULTIDRUG	0.0	-0.02782	0.02782	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_TP_Resistant	PDT000898713.1	1	1	0.9988	0.9829	-0.003497	1	cls__TETRACYCLINE	Drug class	TETRACYCLINE	1.0	4.382463	4.382463	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_TP_Resistant	PDT000898713.1	1	1	0.9988	0.9829	-0.003497	2	acq__aph(3')-Ia	Acquired AMR gene	aph(3')-Ia	1.0	1.277161	1.277161	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_TP_Resistant	PDT000898713.1	1	1	0.9988	0.9829	-0.003497	3	acq__tet(B)	Acquired AMR gene	tet(B)	1.0	0.32552	0.32552	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_TP_Resistant	PDT000898713.1	1	1	0.9988	0.9829	-0.003497	4	acq__sul2	Acquired AMR gene	sul2	1.0	0.200977	0.200977	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_TP_Resistant	PDT000898713.1	1	1	0.9988	0.9829	-0.003497	5	acq__aph(6)-Id	Acquired AMR gene	aph(6)-Id	1.0	0.197048	0.197048	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_TP_Resistant	PDT000898713.1	1	1	0.9988	0.9829	-0.003497	6	acq__tet(A)	Acquired AMR gene	tet(A)	0.0	-0.18909	0.18909	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_TP_Resistant	PDT000898713.1	1	1	0.9988	0.9829	-0.003497	7	fam__blaCMY	Gene family	blaCMY	1.0	0.100967	0.100967	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_TP_Resistant	PDT000898713.1	1	1	0.9988	0.9829	-0.003497	8	int__emrD	Intrinsic determinant	emrD	0.0	0.089619	0.089619	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001903602.2	0	0	0.0097	0.011	-0.003497	1	cls__TETRACYCLINE	Drug class	TETRACYCLINE	0.0	-3.554781	3.554781	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001903602.2	0	0	0.0097	0.011	-0.003497	2	acq__tet(B)	Acquired AMR gene	tet(B)	0.0	-0.272195	0.272195	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001903602.2	0	0	0.0097	0.011	-0.003497	3	acq__tet(A)	Acquired AMR gene	tet(A)	0.0	-0.194637	0.194637	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001903602.2	0	0	0.0097	0.011	-0.003497	4	fam__blaCTX-M	Gene family	blaCTX-M	1.0	-0.15172	0.15172	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001903602.2	0	0	0.0097	0.011	-0.003497	5	int__emrD	Intrinsic determinant	emrD	0.0	0.134339	0.134339	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001903602.2	0	0	0.0097	0.011	-0.003497	6	acq__aph(6)-Id	Acquired AMR gene	aph(6)-Id	0.0	-0.060795	0.060795	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001903602.2	0	0	0.0097	0.011	-0.003497	7	acq__blaCTX-M-55	Acquired AMR gene	blaCTX-M-55	1.0	-0.056907	0.056907	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001903602.2	0	0	0.0097	0.011	-0.003497	8	fam__nfsA	Gene family	nfsA	0.0	-0.052278	0.052278	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT000898618.1	1	0	0.0118	0.0113	-0.003497	1	cls__TETRACYCLINE	Drug class	TETRACYCLINE	0.0	-3.59067	3.59067	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT000898618.1	1	0	0.0118	0.0113	-0.003497	2	acq__tet(B)	Acquired AMR gene	tet(B)	0.0	-0.266132	0.266132	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT000898618.1	1	0	0.0118	0.0113	-0.003497	3	acq__tet(A)	Acquired AMR gene	tet(A)	0.0	-0.255654	0.255654	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT000898618.1	1	0	0.0118	0.0113	-0.003497	4	int__emrD	Intrinsic determinant	emrD	0.0	0.107938	0.107938	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT000898618.1	1	0	0.0118	0.0113	-0.003497	5	fam__nfsA	Gene family	nfsA	0.0	-0.090667	0.090667	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT000898618.1	1	0	0.0118	0.0113	-0.003497	6	acq__aph(6)-Id	Acquired AMR gene	aph(6)-Id	0.0	-0.05984	0.05984	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT000898618.1	1	0	0.0118	0.0113	-0.003497	7	acq__tet(C)	Acquired AMR gene	tet(C)	0.0	-0.05273	0.05273	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT000898618.1	1	0	0.0118	0.0113	-0.003497	8	fam__blaCMY	Gene family	blaCMY	0.0	-0.051325	0.051325	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001830848.2	0	1	0.9968	0.9824	-0.003497	1	cls__TETRACYCLINE	Drug class	TETRACYCLINE	1.0	3.986074	3.986074	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001830848.2	0	1	0.9968	0.9824	-0.003497	2	acq__tet(A)	Acquired AMR gene	tet(A)	1.0	1.338271	1.338271	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001830848.2	0	1	0.9968	0.9824	-0.003497	3	cls__MACROLIDE	Drug class	MACROLIDE	1.0	0.416243	0.416243	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001830848.2	0	1	0.9968	0.9824	-0.003497	4	acq__aadA5	Acquired AMR gene	aadA5	1.0	0.304393	0.304393	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001830848.2	0	1	0.9968	0.9824	-0.003497	5	acq__tet(B)	Acquired AMR gene	tet(B)	0.0	-0.280179	0.280179	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001830848.2	0	1	0.9968	0.9824	-0.003497	6	acq__mrx(A)	Acquired AMR gene	mrx(A)	1.0	0.234452	0.234452	toward_resistant
+tetracycline	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001830848.2	0	1	0.9968	0.9824	-0.003497	7	fam__blaCTX-M	Gene family	blaCTX-M	1.0	-0.227484	0.227484	toward_susceptible
+tetracycline	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001830848.2	0	1	0.9968	0.9824	-0.003497	8	fam__parE	Gene family	parE	1.0	0.146591	0.146591	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_TP_Resistant	PDT001341902.1	1	1	0.9935	0.9692	0.01371	1	fam__blaCTX-M	Gene family	blaCTX-M	1.0	3.425958	3.425958	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_TP_Resistant	PDT001341902.1	1	1	0.9935	0.9692	0.01371	2	mut__parC_S80I	Point mutation	parC_S80I	1.0	0.584945	0.584945	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_TP_Resistant	PDT001341902.1	1	1	0.9935	0.9692	0.01371	3	fam__blaCMY	Gene family	blaCMY	0.0	-0.576293	0.576293	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_TP_Resistant	PDT001341902.1	1	1	0.9935	0.9692	0.01371	4	acq__mph(A)	Acquired AMR gene	mph(A)	1.0	0.463391	0.463391	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_TP_Resistant	PDT001341902.1	1	1	0.9935	0.9692	0.01371	5	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	1.0	0.271972	0.271972	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_TP_Resistant	PDT001341902.1	1	1	0.9935	0.9692	0.01371	6	fam__blaOXA	Gene family	blaOXA	1.0	0.254679	0.254679	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_TP_Resistant	PDT001341902.1	1	1	0.9935	0.9692	0.01371	7	mut__gyrA_S83L	Point mutation	gyrA_S83L	1.0	0.251047	0.251047	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_TP_Resistant	PDT001341902.1	1	1	0.9935	0.9692	0.01371	8	cls__QUINOLONE	Drug class	QUINOLONE	1.0	0.23073	0.23073	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001341313.1	0	0	0.0103	0.0574	0.01371	1	fam__blaCTX-M	Gene family	blaCTX-M	0.0	-1.666841	1.666841	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001341313.1	0	0	0.0103	0.0574	0.01371	2	fam__blaCMY	Gene family	blaCMY	0.0	-1.645	1.645	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001341313.1	0	0	0.0103	0.0574	0.01371	3	acq__tet(B)	Acquired AMR gene	tet(B)	1.0	-0.258383	0.258383	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001341313.1	0	0	0.0103	0.0574	0.01371	4	cls__QUINOLONE	Drug class	QUINOLONE	0.0	-0.180826	0.180826	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001341313.1	0	0	0.0103	0.0574	0.01371	5	acq__blaCMY-2	Acquired AMR gene	blaCMY-2	0.0	-0.154379	0.154379	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001341313.1	0	0	0.0103	0.0574	0.01371	6	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	0.0	-0.120354	0.120354	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001341313.1	0	0	0.0103	0.0574	0.01371	7	fam__ampC	Gene family	ampC	0.0	-0.084743	0.084743	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001341313.1	0	0	0.0103	0.0574	0.01371	8	mut__parC_S80I	Point mutation	parC_S80I	0.0	-0.077307	0.077307	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001463636.1	1	0	0.4071	0.4709	0.01371	1	fam__ampC	Gene family	ampC	1.0	2.186162	2.186162	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001463636.1	1	0	0.4071	0.4709	0.01371	2	fam__blaCTX-M	Gene family	blaCTX-M	0.0	-1.271438	1.271438	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001463636.1	1	0	0.4071	0.4709	0.01371	3	fam__blaCMY	Gene family	blaCMY	0.0	-1.261042	1.261042	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001463636.1	1	0	0.4071	0.4709	0.01371	4	mut__ampC_T-32A	Point mutation	ampC_T-32A	1.0	0.862455	0.862455	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001463636.1	1	0	0.4071	0.4709	0.01371	5	acq__tet(B)	Acquired AMR gene	tet(B)	1.0	-0.173664	0.173664	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001463636.1	1	0	0.4071	0.4709	0.01371	6	acq__blaCMY-2	Acquired AMR gene	blaCMY-2	0.0	-0.128388	0.128388	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001463636.1	1	0	0.4071	0.4709	0.01371	7	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	0.0	-0.087098	0.087098	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001463636.1	1	0	0.4071	0.4709	0.01371	8	cls__MULTIDRUG	Drug class	MULTIDRUG	0.0	-0.080975	0.080975	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001341905.1	0	1	0.7695	0.7312	0.01371	1	fam__blaCTX-M	Gene family	blaCTX-M	0.0	-1.195976	1.195976	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001341905.1	0	1	0.7695	0.7312	0.01371	2	fam__blaCMY	Gene family	blaCMY	0.0	-1.166226	1.166226	toward_susceptible
+ceftriaxone	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001341905.1	0	1	0.7695	0.7312	0.01371	3	mut__parC_S80I	Point mutation	parC_S80I	1.0	1.150908	1.150908	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001341905.1	0	1	0.7695	0.7312	0.01371	4	acq__mph(A)	Acquired AMR gene	mph(A)	1.0	0.72668	0.72668	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001341905.1	0	1	0.7695	0.7312	0.01371	5	mut__gyrA_S83L	Point mutation	gyrA_S83L	1.0	0.701263	0.701263	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001341905.1	0	1	0.7695	0.7312	0.01371	6	cls__QUINOLONE	Drug class	QUINOLONE	1.0	0.584875	0.584875	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001341905.1	0	1	0.7695	0.7312	0.01371	7	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	1.0	0.350739	0.350739	toward_resistant
+ceftriaxone	primary	E4	XGBoost	Representative_FP_FalseResistant	PDT001341905.1	0	1	0.7695	0.7312	0.01371	8	mut__parE_S458A	Point mutation	parE_S458A	1.0	0.31703	0.31703	toward_resistant
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TP_Resistant	PDT000197012.1	1	1	0.9965	0.8804	0.01176	1	fam__blaCMY	Gene family	blaCMY	1.0	2.32655	2.32655	toward_resistant
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TP_Resistant	PDT000197012.1	1	1	0.9965	0.8804	0.01176	2	fam__ampC	Gene family	ampC	1.0	1.42297	1.42297	toward_resistant
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TP_Resistant	PDT000197012.1	1	1	0.9965	0.8804	0.01176	3	fam__ftsI	Gene family	ftsI	1.0	0.802615	0.802615	toward_resistant
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TP_Resistant	PDT000197012.1	1	1	0.9965	0.8804	0.01176	4	fam__blaOXA	Gene family	blaOXA	1.0	0.583541	0.583541	toward_resistant
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TP_Resistant	PDT000197012.1	1	1	0.9965	0.8804	0.01176	5	fam__nfsB	Gene family	nfsB	1.0	0.323197	0.323197	toward_resistant
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TP_Resistant	PDT000197012.1	1	1	0.9965	0.8804	0.01176	6	acq__tet(A)	Acquired AMR gene	tet(A)	0.0	-0.221859	0.221859	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TP_Resistant	PDT000197012.1	1	1	0.9965	0.8804	0.01176	7	acq__blaCMY-2	Acquired AMR gene	blaCMY-2	0.0	-0.195596	0.195596	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TP_Resistant	PDT000197012.1	1	1	0.9965	0.8804	0.01176	8	cls__MULTIDRUG	Drug class	MULTIDRUG	1.0	0.177424	0.177424	toward_resistant
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001340609.1	0	0	0.0247	0.012	0.01176	1	fam__blaCMY	Gene family	blaCMY	0.0	-1.938384	1.938384	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001340609.1	0	0	0.0247	0.012	0.01176	2	cls__QUINOLONE	Drug class	QUINOLONE	0.0	-0.2695	0.2695	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001340609.1	0	0	0.0247	0.012	0.01176	3	fam__blaOXA	Gene family	blaOXA	0.0	-0.250472	0.250472	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001340609.1	0	0	0.0247	0.012	0.01176	4	fam__ampC	Gene family	ampC	0.0	-0.197529	0.197529	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001340609.1	0	0	0.0247	0.012	0.01176	5	fam__blaTEM	Gene family	blaTEM	0.0	-0.16431	0.16431	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001340609.1	0	0	0.0247	0.012	0.01176	6	mut__parC_S80I	Point mutation	parC_S80I	0.0	-0.119847	0.119847	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001340609.1	0	0	0.0247	0.012	0.01176	7	acq__blaCMY-2	Acquired AMR gene	blaCMY-2	0.0	-0.084418	0.084418	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_TN_Susceptible	PDT001340609.1	0	0	0.0247	0.012	0.01176	8	cls__TRIMETHOPRIM	Drug class	TRIMETHOPRIM	0.0	-0.079743	0.079743	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001341518.1	1	0	0.0287	0.0123	0.01176	1	fam__blaCMY	Gene family	blaCMY	0.0	-1.625285	1.625285	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001341518.1	1	0	0.0287	0.0123	0.01176	2	cls__QUINOLONE	Drug class	QUINOLONE	0.0	-0.348943	0.348943	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001341518.1	1	0	0.0287	0.0123	0.01176	3	mut__marR_S3N	Point mutation	marR_S3N	1.0	-0.334174	0.334174	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001341518.1	1	0	0.0287	0.0123	0.01176	4	fam__blaOXA	Gene family	blaOXA	0.0	-0.250472	0.250472	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001341518.1	1	0	0.0287	0.0123	0.01176	5	fam__ampC	Gene family	ampC	0.0	-0.197136	0.197136	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001341518.1	1	0	0.0287	0.0123	0.01176	6	fam__blaTEM	Gene family	blaTEM	0.0	-0.164045	0.164045	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001341518.1	1	0	0.0287	0.0123	0.01176	7	mut__parC_S80I	Point mutation	parC_S80I	0.0	-0.12448	0.12448	toward_susceptible
+amoxicillin-clavulanic acid	primary	E4	XGBoost	Representative_FN_MissedResistant	PDT001341518.1	1	0	0.0287	0.0123	0.01176	8	int__emrD	Intrinsic determinant	emrD	1.0	0.10597	0.10597	toward_resistant
+meropenem	exploratory_only	E4	XGBoost	Representative_TP_Resistant	PDT000923142.1	1	1	0.9991	0.7615	0.019006	1	fam__blaNDM	Gene family	blaNDM	1.0	6.966612	6.966612	toward_resistant
+meropenem	exploratory_only	E4	XGBoost	Representative_TP_Resistant	PDT000923142.1	1	1	0.9991	0.7615	0.019006	2	mut__gyrA_D87N	Point mutation	gyrA_D87N	1.0	0.600705	0.600705	toward_resistant
+meropenem	exploratory_only	E4	XGBoost	Representative_TP_Resistant	PDT000923142.1	1	1	0.9991	0.7615	0.019006	3	fam__cirA	Gene family	cirA	1.0	-0.394911	0.394911	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TP_Resistant	PDT000923142.1	1	1	0.9991	0.7615	0.019006	4	fam__blaOXA	Gene family	blaOXA	0.0	-0.335852	0.335852	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TP_Resistant	PDT000923142.1	1	1	0.9991	0.7615	0.019006	5	fam__blaCMY	Gene family	blaCMY	1.0	0.31606	0.31606	toward_resistant
+meropenem	exploratory_only	E4	XGBoost	Representative_TP_Resistant	PDT000923142.1	1	1	0.9991	0.7615	0.019006	6	cls__MULTIDRUG	Drug class	MULTIDRUG	1.0	-0.172364	0.172364	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TP_Resistant	PDT000923142.1	1	1	0.9991	0.7615	0.019006	7	acq__dfrA12	Acquired AMR gene	dfrA12	1.0	0.156019	0.156019	toward_resistant
+meropenem	exploratory_only	E4	XGBoost	Representative_TP_Resistant	PDT000923142.1	1	1	0.9991	0.7615	0.019006	8	cls__MACROLIDE	Drug class	MACROLIDE	1.0	-0.147209	0.147209	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TN_Susceptible	PDT001341244.1	0	0	0.0016	0.0037	0.019006	1	fam__blaNDM	Gene family	blaNDM	0.0	-1.333208	1.333208	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TN_Susceptible	PDT001341244.1	0	0	0.0016	0.0037	0.019006	2	mut__gyrA_D87N	Point mutation	gyrA_D87N	0.0	-1.175406	1.175406	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TN_Susceptible	PDT001341244.1	0	0	0.0016	0.0037	0.019006	3	mut__cyaA_S352T	Point mutation	cyaA_S352T	1.0	-0.542892	0.542892	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TN_Susceptible	PDT001341244.1	0	0	0.0016	0.0037	0.019006	4	fam__cirA	Gene family	cirA	1.0	-0.461285	0.461285	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TN_Susceptible	PDT001341244.1	0	0	0.0016	0.0037	0.019006	5	fam__blaOXA	Gene family	blaOXA	0.0	-0.427611	0.427611	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TN_Susceptible	PDT001341244.1	0	0	0.0016	0.0037	0.019006	6	acq__tet(A)	Acquired AMR gene	tet(A)	1.0	-0.365805	0.365805	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TN_Susceptible	PDT001341244.1	0	0	0.0016	0.0037	0.019006	7	cls__AMINOGLYCOSIDE	Drug class	AMINOGLYCOSIDE	1.0	-0.313937	0.313937	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_TN_Susceptible	PDT001341244.1	0	0	0.0016	0.0037	0.019006	8	cls__MACROLIDE	Drug class	MACROLIDE	1.0	-0.294127	0.294127	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_FN_MissedResistant	PDT001341406.1	1	0	0.0383	0.0044	0.019006	1	fam__blaNDM	Gene family	blaNDM	0.0	-1.221616	1.221616	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_FN_MissedResistant	PDT001341406.1	1	0	0.0383	0.0044	0.019006	2	mut__gyrA_D87N	Point mutation	gyrA_D87N	0.0	-0.901523	0.901523	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_FN_MissedResistant	PDT001341406.1	1	0	0.0383	0.0044	0.019006	3	int__mdtM	Intrinsic determinant	mdtM	0.0	-0.502387	0.502387	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_FN_MissedResistant	PDT001341406.1	1	0	0.0383	0.0044	0.019006	4	int__emrD	Intrinsic determinant	emrD	1.0	0.306511	0.306511	toward_resistant
+meropenem	exploratory_only	E4	XGBoost	Representative_FN_MissedResistant	PDT001341406.1	1	0	0.0383	0.0044	0.019006	5	fam__blaTEM	Gene family	blaTEM	1.0	-0.246786	0.246786	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_FN_MissedResistant	PDT001341406.1	1	0	0.0383	0.0044	0.019006	6	fam__blaOXA	Gene family	blaOXA	0.0	-0.243035	0.243035	toward_susceptible
+meropenem	exploratory_only	E4	XGBoost	Representative_FN_MissedResistant	PDT001341406.1	1	0	0.0383	0.0044	0.019006	7	acq__tet(A)	Acquired AMR gene	tet(A)	0.0	0.170938	0.170938	toward_resistant
+meropenem	exploratory_only	E4	XGBoost	Representative_FN_MissedResistant	PDT001341406.1	1	0	0.0383	0.0044	0.019006	8	acq__blaCMY-2	Acquired AMR gene	blaCMY-2	0.0	-0.132397	0.132397	toward_susceptible

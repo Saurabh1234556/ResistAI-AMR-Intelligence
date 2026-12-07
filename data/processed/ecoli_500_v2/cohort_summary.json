@@ -1,0 +1,65 @@
+{
+  "cohort_id": "ecoli_500_v2",
+  "provenance": "Published Reference",
+  "candidate_isolate_count": 516776,
+  "selected_isolate_count": 500,
+  "excluded_isolate_count": 82579,
+  "amr_detection_count": 4437,
+  "unique_amr_gene_count": 244,
+  "unique_gene_family_count": 112,
+  "drug_class_count": 23,
+  "resistance_mechanism_count": 0,
+  "collection_year_coverage": {
+    "populated_isolates": 418,
+    "min_year": 1980,
+    "max_year": 2026
+  },
+  "geographic_coverage": {
+    "populated_isolates": 440,
+    "unique_countries": 53
+  },
+  "missing_metadata_counts": {
+    "assembly_accession": 94,
+    "biosample_accession": 0,
+    "collection_year": 82,
+    "country": 60,
+    "location": 60,
+    "isolation_source": 184,
+    "amrfinderplus_version": 0,
+    "refgene_db_version": 0
+  },
+  "software_version_distribution": {
+    "amrfinderplus_version": {
+      "4.2.7": 500
+    },
+    "refgene_db_version": {
+      "2026-03-24.1": 464,
+      "2026-08-07.1": 17,
+      "2026-05-15.1": 15,
+      "2026-10-29.1": 4
+    }
+  },
+  "validation_status": {
+    "is_valid": true,
+    "error_count": 0,
+    "warning_count": 1,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "DUPLICATE_ISOLATE_GENE",
+        "message": "57 intra-isolate duplicate gene detection(s) collapsed in binary matrix.",
+        "affected_count": 57
+      }
+    ],
+    "metrics": {
+      "selected_isolates": 500,
+      "amr_detections": 4437,
+      "unique_genes": 244,
+      "matrix_shape": [
+        500,
+        244
+      ],
+      "duplicate_isolate_gene_detections": 57
+    }
+  }
+}

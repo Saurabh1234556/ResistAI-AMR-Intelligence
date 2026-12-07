@@ -1,0 +1,428 @@
+relative_path	file_size_bytes	classification	reason	runtime_required	scientific_provenance_required
+ui/real_world_ecoli.py	17573	INCLUDE	Streamlit dashboard UI module	true	false
+src/reporting/report_generator.py	17008	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/published/amrfinder_test_dna_mut_all.tsv	15546	INCLUDE	Runtime demo/published reference fixture copied into Dockerfile.backend	true	true
+src/data_loader.py	13660	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/demo/synthetic_amr_cohort.csv	13154	INCLUDE	Runtime demo/published reference fixture copied into Dockerfile.backend	true	true
+src/reporting/exporter.py	12889	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+tests/test_phase3_4_inference_and_api.py	10826	INCLUDE	Automated pytest verification suite	false	false
+tests/test_acquisition.py	10439	INCLUDE	Automated pytest verification suite	false	false
+docs/ML_FIRST_PRODUCT_ROADMAP.md	10242	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+src/analytics/cooccurrence.py	10196	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/inference/model_registry.py	9962	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/validation.py	9795	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/inference/prediction_engine.py	9702	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/demo/generate_synthetic_cohort.py	8570	INCLUDE	Runtime demo/published reference fixture copied into Dockerfile.backend	true	true
+src/analytics/summary.py	7897	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/api/routes/predictions.py	7865	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/inference/feature_validator.py	7850	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/parsers/rgi_parser.py	7624	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+ui/overview.py	7553	INCLUDE	Streamlit dashboard UI module	true	false
+tests/test_parsers.py	7369	INCLUDE	Automated pytest verification suite	false	false
+tests/test_phase2_ecoli.py	7340	INCLUDE	Automated pytest verification suite	false	false
+src/api/routes/analytics.py	7270	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+tests/test_stage4.py	7269	INCLUDE	Automated pytest verification suite	false	false
+tests/test_phase3_1_ml_data.py	7153	INCLUDE	Automated pytest verification suite	false	false
+ui/surveillance.py	6766	INCLUDE	Streamlit dashboard UI module	true	false
+data/dataset_catalog.json	6758	INCLUDE	Dataset catalog referenced by runtime loader and Dockerfile.backend	true	true
+src/visualization/charts.py	6616	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+README.md	6560	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+data/published/amrfinder_test_both.tsv	6460	INCLUDE	Runtime demo/published reference fixture copied into Dockerfile.backend	true	true
+ui/gene_explorer.py	6319	INCLUDE	Streamlit dashboard UI module	true	false
+ui/species_comparison.py	6167	INCLUDE	Streamlit dashboard UI module	true	false
+src/parsers/generic_parser.py	6101	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+ui/ml_inference.py	6030	INCLUDE	Streamlit dashboard UI module	true	false
+docs/NCBI_ECOLI_COHORT.md	5880	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+data/published/amrfinder_test_dna.tsv	5767	INCLUDE	Runtime demo/published reference fixture copied into Dockerfile.backend	true	true
+docs/ECOLI_BIOLOGICAL_INTERPRETATION.md	5670	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+ui/upload_analysis.py	5566	INCLUDE	Streamlit dashboard UI module	true	false
+tests/test_phase3_3_xai.py	5559	INCLUDE	Automated pytest verification suite	false	false
+tests/test_phase2_3.py	5465	INCLUDE	Automated pytest verification suite	false	false
+docs/ECOLI_AMR_ANALYSIS_REPORT.md	5361	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+tests/test_phase2_2.py	5312	INCLUDE	Automated pytest verification suite	false	false
+ui/resistance_profiles.py	5274	INCLUDE	Streamlit dashboard UI module	true	false
+tests/test_phase3_4_1_inference_validation.py	5214	INCLUDE	Automated pytest verification suite	false	false
+tests/test_phase3_2_ml_benchmark.py	5204	INCLUDE	Automated pytest verification suite	false	false
+ui/cooccurrence_network.py	5161	INCLUDE	Streamlit dashboard UI module	true	false
+docs/EXTERNAL_VALIDATION_DATASET_ASSESSMENT.md	5129	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+ui/research_reports.py	5048	INCLUDE	Streamlit dashboard UI module	true	false
+src/analytics/species_compare.py	5016	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/inference/feature_transformer.py	4950	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+app.py	4945	INCLUDE	Core repository configuration, packaging, or release documentation	true	false
+docs/EXPLAINABLE_AI.md	4753	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+tests/test_phase3_2_1_validation_audit.py	4664	INCLUDE	Automated pytest verification suite	false	false
+src/schema.py	4539	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+docs/ECOLI_POPULATION_STRUCTURE_AUDIT.md	4382	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+tests/test_analytics_and_ui.py	4371	INCLUDE	Automated pytest verification suite	false	false
+src/parsers/amrfinder_parser.py	4234	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/analytics/surveillance.py	4201	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+docs/ML_INFERENCE_ENGINE.md	4123	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+ui/theme.py	4066	INCLUDE	Streamlit dashboard UI module	true	false
+THIRD_PARTY_NOTICES.md	3962	INCLUDE	Core repository configuration, packaging, or release documentation	false	true
+tests/test_stage5_reports.py	3903	INCLUDE	Automated pytest verification suite	false	false
+tests/test_data_loader.py	3722	INCLUDE	Automated pytest verification suite	false	false
+data/published/amrfinder_test_prot.tsv	3690	INCLUDE	Runtime demo/published reference fixture copied into Dockerfile.backend	true	true
+tests/test_validation.py	3675	INCLUDE	Automated pytest verification suite	false	false
+src/api/main.py	3393	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/inference/model_loader.py	3250	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/api/routes/xai.py	3219	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/parsers/detector.py	3147	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/inference/prediction_schema.py	3134	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/analytics/resistance_profile.py	2368	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+docs/INFERENCE_VALIDATION_AUDIT.md	2321	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+src/api/schemas.py	2280	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/published/amrfinder_test_disrupt.tsv	2217	INCLUDE	Runtime demo/published reference fixture copied into Dockerfile.backend	true	true
+src/api/routes/models.py	2095	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+tests/test_schema.py	2079	INCLUDE	Automated pytest verification suite	false	false
+tests/test_phase3_5_api_extensions.py	1915	INCLUDE	Automated pytest verification suite	false	false
+docs/SCIENTIFIC_METHODS.md	1879	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+CHANGELOG.md	1767	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+src/api/routes/health.py	1150	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+LICENSE	1064	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+CONTRIBUTING.md	940	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+src/ml/inference/inference_logger.py	926	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/inference/__init__.py	898	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+docs/DATA_PROVENANCE.md	771	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+data/demo/README.md	763	INCLUDE	Runtime demo/published reference fixture copied into Dockerfile.backend	true	true
+CITATION.cff	669	INCLUDE	Core repository configuration, packaging, or release documentation	false	true
+.gitignore	650	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+src/parsers/__init__.py	464	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+requirements.txt	381	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+src/visualization/__init__.py	72	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/reporting/__init__.py	71	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+ui/__init__.py	69	INCLUDE	Streamlit dashboard UI module	true	false
+src/analytics/__init__.py	68	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+tests/__init__.py	44	INCLUDE	Automated pytest verification suite	false	false
+src/api/routes/__init__.py	42	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/api/__init__.py	40	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/__init__.py	29	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/demo/.gitkeep	0	INCLUDE	Runtime demo/published reference fixture copied into Dockerfile.backend	true	true
+data/uploads/.gitkeep	0	INCLUDE	Directory placeholder required for runtime upload directory	true	false
+data/processed/ml_experiments/phase3_4_models/ciprofloxacin_E3_RandomForest.joblib	5136811	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_4_models/tetracycline_E4_XGBoost.joblib	1523080	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_datasets/ml_isolates.tsv	1440475	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+data/processed/ml_experiments/phase3_4_models/gentamicin_E1_XGBoost.joblib	1339773	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_3_xai/global_feature_importance.tsv	1305533	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_4_models/meropenem_E4_XGBoost.joblib	1297294	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_4_models/trimethoprim-sulfamethoxazole_E4_XGBoost.joblib	1183465	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_4_models/ceftriaxone_E4_XGBoost.joblib	1085591	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_4_models/amoxicillin-clavulanic_acid_E4_XGBoost.joblib	1036023	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ecoli_500_v2/amr_detections.tsv	866373	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500/amr_detections.tsv	552672	EXCLUDE	Superseded v1 E. coli cohort replaced by ecoli_500_v2; zero runtime/test references	false	false
+data/processed/ml_datasets/harmonized_ast_labels.tsv.gz	464481	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+data/processed/ml_experiments/phase3_4_models/ampicillin_E4_LogisticRegression.joblib	407249	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ecoli_500_v2/isolate_gene_matrix.csv	254115	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_datasets/genomic_features.csv.gz	224861	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+data/processed/ml_datasets/metadata_features.tsv	212455	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+data/processed/ml_experiments/phase3_4_models/registry.json	208898	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ecoli_500/isolate_gene_matrix.csv	173212	EXCLUDE	Superseded v1 E. coli cohort replaced by ecoli_500_v2; zero runtime/test references	false	false
+data/processed/ml_experiments/experiment_manifest.json	165139	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/phase3_3_xai/figures/ciprofloxacin_shap_summary.png	159779	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+frontend/package-lock.json	154080	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ml_experiments/phase3_3_xai/figures/cross_antibiotic_shap_heatmap.png	144587	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/trimethoprim-sulfamethoxazole_shap_summary.png	139002	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/acquired_gene_matrix.csv	138566	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/tetracycline_shap_summary.png	138262	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/ceftriaxone_shap_summary.png	138082	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/gentamicin_shap_summary.png	135724	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/meropenem_shap_summary.png	135472	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/amoxicillin-clavulanic_acid_shap_summary.png	132797	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/ampicillin_shap_summary.png	119247	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/mutation_allele_matrix.csv	116015	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_2/figures/threshold_sensitivity.png	113451	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_2/figures/acquired_class_distribution.png	105845	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/amoxicillin-clavulanic_acid_top20_importance.png	103461	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/ceftriaxone_top20_importance.png	103000	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/ciprofloxacin_local_explanations.png	102648	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/trimethoprim-sulfamethoxazole_top20_importance.png	101650	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/meropenem_top20_importance.png	99951	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/ceftriaxone_local_explanations.png	99209	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/ciprofloxacin_top20_importance.png	99031	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/tetracycline_top20_importance.png	97337	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/ampicillin_top20_importance.png	97334	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/trimethoprim-sulfamethoxazole_local_explanations.png	96106	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/meropenem_local_explanations.png	95763	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/amoxicillin-clavulanic_acid_local_explanations.png	95596	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/ampicillin_local_explanations.png	89648	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/gentamicin_local_explanations.png	88309	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_2/figures/acquired_top20_prevalence.png	87911	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/tetracycline_local_explanations.png	87651	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/figures/gentamicin_top20_importance.png	83720	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/core_accessory_genes.tsv	82908	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/calibration_plots/ampicillin_E4_LogisticRegression_cal.png	77863	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/phase3_3_xai/figures/cross_fold_stability.png	74800	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/calibration_plots/gentamicin_E3_XGBoost_cal.png	73597	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/calibration_plots/trimethoprim-sulfamethoxazole_E4_XGBoost_cal.png	73374	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/calibration_plots/meropenem_E5_XGBoost_cal.png	73133	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/calibration_plots/amoxicillin-clavulanic_acid_E4_LogisticRegression_cal.png	72088	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/calibration_plots/ciprofloxacin_E3_XGBoost_cal.png	69208	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ecoli_500_v2/analysis/phase2_3/figures/geographic_isolate_distribution.png	68150	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/determinant_classification.tsv	67142	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/calibration_plots/ceftriaxone_E4_XGBoost_cal.png	65666	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/calibration_plots/tetracycline_E3_RandomForest_cal.png	65513	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ecoli_500_v2/analysis/phase2_3/figures/isolation_source_distribution.png	64429	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500/isolates.tsv	64389	EXCLUDE	Superseded v1 E. coli cohort replaced by ecoli_500_v2; zero runtime/test references	false	false
+data/processed/ml_experiments/phase3_3_xai/figures/feature_category_contributions.png	62471	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/isolates.tsv	61876	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_3/figures/temporal_bin_distribution.png	57729	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/gene_prevalence.tsv	57553	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_2/figures/acquired_class_distribution.svg	56543	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_2/figures/threshold_sensitivity.svg	52689	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_2/figures/acquired_top20_prevalence.svg	52471	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/roc_curves/amoxicillin-clavulanic_acid_E4_LogisticRegression_roc.png	48681	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/roc_curves/ampicillin_E4_LogisticRegression_roc.png	47020	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/roc_curves/trimethoprim-sulfamethoxazole_E4_XGBoost_roc.png	46456	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/roc_curves/tetracycline_E3_RandomForest_roc.png	45425	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ecoli_500_v2/analysis/phase2_3/figures/geographic_isolate_distribution.svg	44661	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/roc_curves/ciprofloxacin_E3_XGBoost_roc.png	44634	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/phase3_3_xai/local_explanations.tsv	44256	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/roc_curves/ceftriaxone_E4_XGBoost_roc.png	44188	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/roc_curves/gentamicin_E3_XGBoost_roc.png	43975	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/roc_curves/meropenem_E5_XGBoost_roc.png	43862	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ecoli_500_v2/analysis/phase2_3/figures/isolation_source_distribution.svg	40912	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_3/figures/temporal_bin_distribution.svg	40192	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/precision_recall_curves/trimethoprim-sulfamethoxazole_E4_XGBoost_pr.png	39485	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/precision_recall_curves/ciprofloxacin_E3_XGBoost_pr.png	37833	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/precision_recall_curves/ampicillin_E4_LogisticRegression_pr.png	36936	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/precision_recall_curves/amoxicillin-clavulanic_acid_E4_LogisticRegression_pr.png	36322	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/phase3_3_xai/shap_values_summary.tsv	35673	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/precision_recall_curves/tetracycline_E3_RandomForest_pr.png	34335	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/precision_recall_curves/gentamicin_E3_XGBoost_pr.png	33599	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/precision_recall_curves/ceftriaxone_E4_XGBoost_pr.png	33014	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/precision_recall_curves/meropenem_E5_XGBoost_pr.png	31866	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ecoli_500_v2/analysis/cooccurrence_edges.tsv	31556	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/network_edges.tsv	31556	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/phase3_7_3_audit/git_release_inventory.tsv	31013	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ml_experiments/benchmark_results.tsv	28720	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/confusion_matrices/amoxicillin-clavulanic_acid_E4_LogisticRegression_cm.png	28015	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+src/analytics/gene_diversity.py	28004	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ml_experiments/confusion_matrices/trimethoprim-sulfamethoxazole_E4_XGBoost_cm.png	27336	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ecoli_500_v2/analysis/phase2_2/acquired_gene_prevalence.tsv	27178	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/confusion_matrices/ampicillin_E4_LogisticRegression_cm.png	26393	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/confusion_matrices/ciprofloxacin_E3_XGBoost_cm.png	25832	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/confusion_matrices/tetracycline_E3_RandomForest_cm.png	25427	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/confusion_matrices/ceftriaxone_E4_XGBoost_cm.png	24831	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/confusion_matrices/gentamicin_E3_XGBoost_cm.png	24794	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/feature_block_comparison.tsv	24782	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/confusion_matrices/meropenem_E5_XGBoost_cm.png	23952	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/phase3_3_xai/biological_feature_annotations.tsv	22584	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+src/ml/validation_audit.py	22347	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/analytics/biological_interpretation.py	20819	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/analytics/population_structure.py	19246	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/src/pages/MlPredictionPage.tsx	17309	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+src/ml/explainability/xai_report.py	16916	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ecoli_500_v2/analysis/phase2_2/network_B_acquired_intrinsic_edges.tsv	16223	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_2/network_A_acquired_edges.tsv	15317	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+src/acquisition/cohort_selection.py	14849	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ecoli_500_v2/analysis/intrinsic_gene_matrix.csv	13545	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/network_nodes.tsv	12472	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+src/ml/dataset_manager.py	11926	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/benchmark.py	11760	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/ast_harmonization.py	11754	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ecoli_500_v2/analysis/gene_diversity_summary.json	11662	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_4_models/backgrounds/ceftriaxone_E4_XGBoost_bg.csv.gz	10696	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_4_models/backgrounds/ampicillin_E4_LogisticRegression_bg.csv.gz	10613	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_4_models/backgrounds/meropenem_E4_XGBoost_bg.csv.gz	10612	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_4_models/backgrounds/amoxicillin-clavulanic_acid_E4_XGBoost_bg.csv.gz	10602	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_4_models/backgrounds/trimethoprim-sulfamethoxazole_E4_XGBoost_bg.csv.gz	10592	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/ml_experiments/phase3_4_models/backgrounds/tetracycline_E4_XGBoost_bg.csv.gz	10309	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+src/db/models.py	8725	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+tests/test_phase3_6_database_and_auth.py	8695	INCLUDE	Automated pytest verification suite	false	false
+data/processed/ml_experiments/model_comparison.tsv	8289	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/phase3_3_xai/xai_validation_report.json	8070	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+tests/test_phase3_6_1_postgres_integration.py	8067	INCLUDE	Automated pytest verification suite	false	false
+frontend/src/layouts/DashboardLayout.tsx	8030	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ecoli_500_v2/analysis/phase2_2/network_A_acquired_nodes.tsv	8002	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+frontend/src/services/apiClient.ts	7825	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+alembic/versions/0001_initial_schema.py	7525	INCLUDE	Alembic database migration script/config required for PostgreSQL schema	true	false
+data/processed/ml_datasets/dataset_validation_report.json	7025	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+src/acquisition/validation.py	6993	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ml_experiments/phase3_4_models/backgrounds/ciprofloxacin_E3_RandomForest_bg.csv.gz	6985	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+frontend/src/types/api.ts	6847	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/src/pages/ExplainableAiPage.tsx	6700	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+src/api/routes/analyses.py	6526	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/api/routes/datasets.py	6143	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/evaluation.py	6015	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/src/pages/UploadAnalysisPage.tsx	5957	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+src/ml/explainability/shap_explainer.py	5681	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/explainability/stability.py	5481	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/src/pages/DatasetRegistryPage.tsx	5363	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/src/App.tsx	5192	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/src/pages/ProjectsPage.tsx	5127	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ecoli_500_v2/analysis/phase2_3/isolation_source_mapping.tsv	5092	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+src/ml/validation.py	5066	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/explainability/biological_mapping.py	4993	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/phase3_7_3_audit/github_file_size_audit.json	4893	INCLUDE	Phase verification and compliance audit artifact	false	true
+src/ml/trainers.py	4855	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/phase3_6_1_audit/postgres_migration_audit.json	4710	INCLUDE	Phase verification and compliance audit artifact	false	true
+src/ml/explainability/feature_importance.py	4612	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ecoli_500_v2/analysis/phase2_3/stratified_associations.tsv	4577	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+src/acquisition/ncbi_client.py	4546	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/src/pages/ModelsInfoPage.tsx	4536	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+src/ml/features.py	4511	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/src/pages/OverviewPage.tsx	4410	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+src/api/routes/projects.py	4336	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/src/pages/AnalysisHistoryPage.tsx	4286	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+docs/REPOSITORY_HYGIENE_AUDIT.md	3975	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+frontend/src/pages/PredictionHistoryPage.tsx	3876	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ml_datasets/class_distribution.tsv	3819	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+src/ml/explainability/local_explanations.py	3678	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ml_experiments/phase3_3_xai/xai_manifest.json	3586	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+frontend/src/pages/AuthPage.tsx	3532	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/external/ncbi_pathogen_detection/manifests/source_manifest.json	3496	INCLUDE	NCBI source_manifest.json recording URL, SHA256, and snapshot provenance	false	true
+src/ml/splitting.py	3252	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/api/routes/auth.py	3159	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/src/pages/CooccurrencePage.tsx	3144	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/src/pages/ResistanceProfilesPage.tsx	3063	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/src/pages/SurveillancePage.tsx	2992	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+src/acquisition/provenance.py	2881	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ml_experiments/phase3_4_models/backgrounds/gentamicin_E1_XGBoost_bg.csv.gz	2757	INCLUDE	Active Phase 3.4 validated model registry, .joblib bundles, and SHAP backgrounds	true	true
+data/processed/phase3_7_3_audit/file_classification.tsv	2756	INCLUDE	Phase verification and compliance audit artifact	false	true
+src/acquisition/source_importer.py	2753	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/src/pages/ReportsPage.tsx	2712	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/src/components/ui/Card.tsx	2702	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ecoli_500_v2/analysis/phase2_2/network_C_mutations_edges.tsv	2669	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+src/auth/dependencies.py	2654	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+docs/DATABASE_ARCHITECTURE.md	2615	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+frontend/src/components/DataTable.tsx	2602	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+docs/DATABASE_SETUP.md	2589	INVESTIGATE	Contains 3 local absolute '/home/saurabh/...' paths (lines 9, 40, 66); sanitize to relative paths before public release	false	false
+docs/DOCKER_ARCHITECTURE.md	2571	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+src/db/config.py	2467	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+docker-compose.app.yml	2384	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+data/external/validation_assessment/dataset_comparison.tsv	2380	INCLUDE	External validation feasibility assessment report	false	true
+frontend/src/components/StateViews.tsx	2380	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+docs/FRONTEND_INTEGRATION_AUDIT.md	2378	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+data/processed/ml_experiments/phase3_2_1/revised_benchmark_results.tsv	2368	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+docs/POSTGRESQL_INTEGRATION_AUDIT.md	2248	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+frontend/src/pages/SpeciesComparisonPage.tsx	2225	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/src/pages/GeneExplorerPage.tsx	2181	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ecoli_500_v2/analysis/phase2_3/metadata_audit.json	2178	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+frontend/src/hooks/useAuth.tsx	2142	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ecoli_500_v2/analysis/phase2_2/robust_acquired_associations.tsv	2097	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_2/acquired_family_prevalence.tsv	2044	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+src/ml/preprocessing.py	1948	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/experiment_tracker.py	1932	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ecoli_500_v2/analysis/phase2_3/geographic_summary.tsv	1915	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+docs/DOCKER_OPTIMIZATION_AUDIT.md	1876	INCLUDE	Technical architecture, scientific methods, or phase audit documentation	false	true
+Dockerfile.backend	1849	INCLUDE	Core repository configuration, packaging, or release documentation	true	false
+data/processed/ecoli_500_v2/analysis/analysis_config.json	1827	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/phase3_7_2_audit/performance_audit.json	1827	INCLUDE	Phase verification and compliance audit artifact	false	true
+frontend/src/lib/utils.ts	1827	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ecoli_500_v2/analysis/phase2_3/isolation_source_gene_prevalence.tsv	1811	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/phase3_7_3_audit/release_readiness_checklist.md	1801	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_7_2_audit/dependency_audit.tsv	1765	INCLUDE	Phase verification and compliance audit artifact	false	true
+src/auth/security.py	1740	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ml_experiments/phase3_2_1/group_split_audit.tsv	1710	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+frontend/src/lib/navigation.ts	1684	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+src/db/session.py	1669	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/README.md	1641	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	false	false
+data/processed/ecoli_500_v2/analysis/phase2_3/geographic_gene_prevalence.tsv	1627	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/cohort_summary.json	1563	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500/cohort_summary.json	1479	EXCLUDE	Superseded v1 E. coli cohort replaced by ecoli_500_v2; zero runtime/test references	false	false
+data/processed/ecoli_500_v2/analysis/phase2_3/temporal_gene_prevalence.tsv	1440	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/phase3_7_3_audit/repository_inventory.tsv	1419	INCLUDE	Phase verification and compliance audit artifact	false	true
+alembic/env.py	1414	INCLUDE	Alembic database migration script/config required for PostgreSQL schema	true	false
+data/processed/ml_experiments/phase3_3_xai/reports/ciprofloxacin_xai_report.md	1400	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/reports/ampicillin_xai_report.md	1387	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/reports/gentamicin_xai_report.md	1384	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/reports/trimethoprim-sulfamethoxazole_xai_report.md	1380	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/reports/amoxicillin-clavulanic_acid_xai_report.md	1364	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/reports/tetracycline_xai_report.md	1364	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+frontend/src/hooks/useResistAiApi.ts	1362	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ml_experiments/phase3_3_xai/reports/meropenem_xai_report.md	1356	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_3_xai/reports/ceftriaxone_xai_report.md	1355	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+frontend/src/components/ErrorBoundary.tsx	1352	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/phase3_7_1_audit/limitations.md	1285	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ml_experiments/phase3_4_1_audit/limitations.md	1260	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/phase3_2_1/validation_audit.json	1219	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/phase3_2_1/selection_protocol.tsv	1198	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+src/ml/model_registry.py	1196	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/phase3_7_1_audit/container_health_audit.json	1164	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ml_datasets/dataset_manifest.json	1140	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+data/processed/phase3_7_2_audit/docker_image_layer_audit.json	1129	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ml_datasets/feature_manifest.json	1122	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+data/processed/phase3_7_3_audit/gitignore_recommendations.md	1089	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_7_2_audit/limitations.md	1070	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_7_2_audit/prediction_parity_audit.tsv	1069	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ecoli_500_v2/analysis/phase2_2/phase2_2_config.json	1057	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+src/ml/explainability/__init__.py	1038	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ecoli_500_v2/cohort_manifest.json	994	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/external/validation_assessment/identifier_overlap_report.tsv	990	INCLUDE	External validation feasibility assessment report	false	true
+frontend/tsconfig.app.tsbuildinfo	972	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/nginx.conf	963	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/phase3_7_1_audit/performance_audit.json	953	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ecoli_500/cohort_manifest.json	948	EXCLUDE	Superseded v1 E. coli cohort replaced by ecoli_500_v2; zero runtime/test references	false	false
+data/processed/phase3_6_1_audit/limitations.md	922	INCLUDE	Phase verification and compliance audit artifact	false	true
+frontend/package.json	914	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ml_experiments/phase3_3_xai/fold_stability.tsv	911	INCLUDE	Phase 3.3 XAI explanations and artifacts copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_4_1_audit/model_integrity_audit.tsv	884	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+src/ml/config.py	881	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/ml_experiments/phase3_2_1/leakage_audit.tsv	865	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_experiments/phase3_2_1/limitations.md	865	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/frontend_audit/performance_audit.json	826	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/external/validation_assessment/phenotype_availability_report.tsv	806	INCLUDE	External validation feasibility assessment report	false	true
+data/processed/frontend_audit/limitations.md	777	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ecoli_500_v2/analysis/phase2_2/threshold_sensitivity.tsv	770	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/phase3_4_1_audit/inference_audit.json	760	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+frontend/eslint.config.js	714	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ecoli_500_v2/analysis/phase2_2/antimicrobial_class_summary.tsv	697	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/phase3_6_1_audit/postgres_integration_audit.tsv	679	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ecoli_500_v2/analysis/phase2_3/missingness_patterns.tsv	668	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+.env.example	666	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+src/db/__init__.py	650	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/index.html	633	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+docker-compose.postgres.yml	631	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+data/processed/phase3_7_1_audit/security_audit.json	621	INCLUDE	Phase verification and compliance audit artifact	false	true
+frontend/vite.config.ts	618	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/frontend_audit/frontend_audit.json	585	INCLUDE	Phase verification and compliance audit artifact	false	true
+frontend/tsconfig.app.json	574	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/phase3_7_2_audit/container_health_audit.json	571	INCLUDE	Phase verification and compliance audit artifact	false	true
+alembic.ini	563	INCLUDE	Core repository configuration, packaging, or release documentation	true	false
+data/processed/ml_experiments/split_manifest.tsv	554	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/phase3_6_audit/phase3_6_audit.json	554	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ecoli_500_v2/analysis/phase2_2/network_summary.tsv	533	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_experiments/class_distribution.tsv	520	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_datasets/missingness_summary.tsv	515	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+data/processed/phase3_7_1_audit/prediction_integration_audit.tsv	507	INCLUDE	Phase verification and compliance audit artifact	false	true
+alembic/script.py.mako	505	INCLUDE	Alembic database migration script/config required for PostgreSQL schema	true	false
+src/auth/__init__.py	503	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+data/processed/phase3_7_3_audit/dependency_environment_audit.json	494	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_7_3_audit/secret_scan_summary.json	491	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_6_1_audit/docker_installation_audit.json	478	INCLUDE	Phase verification and compliance audit artifact	false	true
+frontend/Dockerfile	474	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/phase3_7_1_audit/fullstack_integration_audit.json	466	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_6_1_audit/upload_security_audit.tsv	444	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ecoli_500_v2/analysis/phase2_3/isolation_source_summary.tsv	438	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+.dockerignore	422	INCLUDE	Core repository configuration, packaging, or release documentation	false	false
+data/processed/frontend_audit/page_validation.tsv	420	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_6_1_audit/authorization_audit.tsv	412	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_7_3_audit/data_directory_size_audit.json	409	INCLUDE	Phase verification and compliance audit artifact	false	true
+requirements-api.txt	403	INCLUDE	Core repository configuration, packaging, or release documentation	true	false
+data/processed/phase3_7_1_audit/xai_analytics_audit.tsv	402	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ml_experiments/phase3_4_1_audit/prediction_parity_audit.tsv	376	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/phase3_6_1_audit/database_integrity_audit.json	357	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_7_2_audit/regression_test_audit.json	349	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ml_experiments/phase3_4_1_audit/api_validation_audit.tsv	345	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+data/processed/ml_datasets/matching_summary.tsv	344	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+frontend/tsconfig.node.json	336	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/ecoli_500_v2/analysis/phase2_2/reference_version_sensitivity.tsv	330	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ml_datasets/ast_harmonization_report.json	329	INCLUDE	Curated ML feature/target datasets for benchmark reproducibility	false	true
+data/processed/ecoli_500_v2/analysis/phase2_3/metadata_completeness.tsv	326	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/ecoli_500_v2/analysis/phase2_3/temporal_summary.tsv	315	INCLUDE	Active curated E. coli v2 cohort and analytics copied into Dockerfile.backend	true	true
+data/processed/phase3_7_2_audit/image_optimization_comparison.json	306	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_7_1_audit/database_persistence_audit.json	278	INCLUDE	Phase verification and compliance audit artifact	false	true
+frontend/src/index.css	275	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/phase3_7_1_audit/project_dataset_workflow_audit.tsv	274	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_7_1_audit/authentication_audit.tsv	267	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/phase3_7_1_audit/regression_test_audit.json	234	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/frontend_audit/prediction_workflow_audit.tsv	230	INCLUDE	Phase verification and compliance audit artifact	false	true
+frontend/src/main.tsx	230	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+data/processed/frontend_audit/api_integration_audit.tsv	191	INCLUDE	Phase verification and compliance audit artifact	false	true
+data/processed/ml_experiments/phase3_4_1_audit/feature_reconstruction_audit.tsv	189	INCLUDE	Phase 3.2/3.4 benchmark metrics, manifests, and evaluation figures	false	true
+frontend/tsconfig.json	119	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+src/acquisition/__init__.py	94	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+src/ml/__init__.py	83	INCLUDE	Core Python backend, ML, analytics, DB, auth, or reporting source code	true	false
+frontend/tsconfig.node.tsbuildinfo	47	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/.dockerignore	44	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/.env.example	40	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false
+frontend/src/vite-env.d.ts	38	INCLUDE	React + TypeScript + Vite frontend source/config/Docker asset	true	false

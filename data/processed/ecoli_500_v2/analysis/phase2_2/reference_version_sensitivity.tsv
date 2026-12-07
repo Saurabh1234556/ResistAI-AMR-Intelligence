@@ -1,0 +1,4 @@
+subset	isolates	total_detections	unique_determinants	acquired_detections	unique_acquired_genes	unique_drug_classes
+All detections (including cross-version)	500	4437	244	2116	130	23
+Version-matched only (refgene_db_version == 2026-10-29.1)	4	19	10	6	6	7
+Excluding unmapped ReferenceGeneCatalog annotations	500	4434	243	2116	130	23

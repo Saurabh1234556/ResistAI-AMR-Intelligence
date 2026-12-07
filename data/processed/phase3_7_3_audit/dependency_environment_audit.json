@@ -1,0 +1,7 @@
+{
+  "requirements_txt_purpose": "Full Conda/development environment including Streamlit UI, Plotly, Biopython, OpenPyXL, ML, Auth, DB, and FastAPI.",
+  "requirements_api_txt_purpose": "Slim CPU-only FastAPI production container dependencies (xgboost-cpu==3.4.0, scikit-learn==1.9.0; excludes streamlit/pyarrow/plotly/biopython/openpyxl).",
+  "phase3_6_db_auth_deps_preserved_in_requirements_txt": true,
+  "dockerfile_backend_uses": "requirements-api.txt",
+  "conda_streamlit_compatible": true
+}

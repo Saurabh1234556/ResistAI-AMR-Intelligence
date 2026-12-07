@@ -1,0 +1,81 @@
+{
+  "phase3_7_2_warm_measurements": {
+    "api_health_ms": {
+      "sample_count": 15,
+      "median_ms": 0.93,
+      "p95_ms": 1.48,
+      "min_ms": 0.74,
+      "max_ms": 1.7
+    },
+    "api_models_ms": {
+      "sample_count": 15,
+      "median_ms": 1.01,
+      "p95_ms": 1.13,
+      "min_ms": 0.83,
+      "max_ms": 1.54
+    },
+    "api_predict_single_with_shap_ms": {
+      "sample_count": 10,
+      "median_ms": 22.8,
+      "p95_ms": 23.66,
+      "min_ms": 22.24,
+      "max_ms": 60.78
+    },
+    "api_predict_batch_20_ms": {
+      "sample_count": 5,
+      "median_ms": 15.75,
+      "p95_ms": 15.82,
+      "min_ms": 14.96,
+      "max_ms": 32.24
+    }
+  },
+  "phase3_7_1_baseline": {
+    "measurement_environment": "Local Docker Compose on Ubuntu 24.04.5 LTS",
+    "frontend_get_ms": {
+      "sample_count": 15,
+      "median_ms": 0.53,
+      "p95_ms": 0.59,
+      "min_ms": 0.32,
+      "max_ms": 0.61
+    },
+    "api_health_ms": {
+      "sample_count": 15,
+      "median_ms": 1.07,
+      "p95_ms": 1.43,
+      "min_ms": 0.84,
+      "max_ms": 1.61
+    },
+    "api_models_ms": {
+      "sample_count": 15,
+      "median_ms": 1.18,
+      "p95_ms": 1.79,
+      "min_ms": 0.93,
+      "max_ms": 1.84
+    },
+    "api_predict_single_cold_ms": 72.54,
+    "api_predict_single_warm_ms": {
+      "sample_count": 7,
+      "median_ms": 142.76,
+      "p95_ms": 168.46,
+      "min_ms": 117.49,
+      "max_ms": 193.93
+    },
+    "api_predict_batch_20_ms": {
+      "sample_count": 5,
+      "median_ms": 18.36,
+      "p95_ms": 18.54,
+      "min_ms": 17.9,
+      "max_ms": 19.19
+    },
+    "postgres_select_count_ms": {
+      "sample_count": 15,
+      "median_ms": 0.56,
+      "p95_ms": 0.65,
+      "min_ms": 0.26,
+      "max_ms": 0.74
+    }
+  },
+  "ui_immediate_history_refresh_in_container": true,
+  "ui_xai_ok": true,
+  "ui_page_errors": []
+}

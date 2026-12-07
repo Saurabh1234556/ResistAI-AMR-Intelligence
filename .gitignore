@@ -22,13 +22,31 @@ data/uploads/*
 *.bak
 .env
 .env.*
+!.env.example
 *.key
 *.pem
 exports/
 *.pdf
 *.xlsx
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+
+# Large raw datasets, superseded v1 cohort & heavy training model artifacts (excluded from Git)
+data/external/ncbi_pathogen_detection/raw/
+data/processed/ecoli_500/
+data/processed/ml_experiments/model_artifacts/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
 
 # OS / IDE
 .DS_Store
 .vscode/
 .idea/
+
+# TypeScript build cache files
+*.tsbuildinfo

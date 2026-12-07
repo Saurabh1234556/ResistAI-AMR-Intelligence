@@ -1,0 +1,17 @@
+{
+  "nginx_server_tokens_hidden": true,
+  "security_headers_present": [
+    "X-Content-Type-Options",
+    "X-Frame-Options",
+    "Referrer-Policy",
+    "Permissions-Policy"
+  ],
+  "argon2id_password_hashing": true,
+  "jwt_hs256_expiration_enforced": true,
+  "cross_user_403_isolation": true,
+  "upload_path_traversal_sanitized": true,
+  "upload_size_and_ext_enforced": true,
+  "postgres_localhost_only": "127.0.0.1:5432",
+  "backend_port_not_published_to_host": true,
+  "frontend_jwt_storage_tradeoff": "Stored in localStorage (resistai_token); XSS mitigation relies on React escaping and zero dangerouslySetInnerHTML."
+}

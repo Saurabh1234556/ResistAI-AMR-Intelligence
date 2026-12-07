@@ -1,0 +1,16 @@
+{
+  "audit_version": "3.5.1",
+  "browser_engine": "Google Chrome (Playwright headless)",
+  "pages_verified": 11,
+  "all_pages_rendered": true,
+  "all_prediction_checks_passed": true,
+  "all_api_ui_checks_passed": true,
+  "console_errors_count": 3,
+  "page_errors_count": 0,
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+    "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+    "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+  ],
+  "page_errors": []
+}

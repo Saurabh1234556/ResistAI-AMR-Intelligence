@@ -1,0 +1,9 @@
+check	status	notes
+postgres_connectivity	PASS	PostgreSQL 16.16 on 127.0.0.1:5432
+alembic_upgrade_head	PASS	0001_initial_schema (head)
+disposable_db_downgrade_reupgrade	PASS	resistai_mig_test upgraded/downgraded/re-upgraded and dropped
+auth_register_login_jwt	PASS	Argon2id hash + HS256 JWT + expiration/invalid token 401
+project_crud_and_ownership	PASS	403 on cross-user GET/PATCH/DELETE; 409 on duplicate name
+dataset_csv_tsv_upload	PASS	SHA-256 + JSONB metadata + explicit raw_file_retained
+prediction_persistence_and_parity	PASS	Single & batch predictions match ML engine exactly
+analysis_report_audit_events	PASS	Completed analysis, SHA-256 report, and audit_events verified

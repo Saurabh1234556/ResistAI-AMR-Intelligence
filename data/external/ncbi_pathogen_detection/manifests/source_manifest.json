@@ -1,0 +1,57 @@
+{
+  "manifest_version": "1.0",
+  "generated_at_utc": "2026-12-06T17:47:42Z",
+  "sources": [
+    {
+      "source_organization": "NCBI",
+      "resource_name": "NCBI Pathogen Detection Escherichia coli and Shigella AMR Metadata",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Escherichia_coli_Shigella/latest_snps/AMR/PDG000000004.6500.amr.metadata.tsv",
+      "retrieved_at_utc": "2026-12-06T17:34:49Z",
+      "original_filename": "PDG000000004.6500.amr.metadata.slice.tsv",
+      "file_size_bytes": 4193656,
+      "sha256": "6f3157b048ff01a656cdd6301c75b5a54a49ad8fe578f7dca5cbe3ffbd9be54f",
+      "original_file_format": "TSV (tab-delimited)",
+      "download_method": "HTTP Range slice (first 4 MiB, trailing partial line trimmed)",
+      "query_and_filters": "Organism group: Escherichia coli and Shigella; snapshot PDG000000004.6500",
+      "ncbi_snapshot_id": "PDG000000004.6500",
+      "amrfinderplus_version": "4.2.7",
+      "refgene_db_version": "2026-03-24.1, 2026-05-15.1, 2026-08-07.1, 2026-10-29.1",
+      "source_record_count": 4752,
+      "missing_metadata_notes": "Some isolates have NULL collection_date or geo_loc_name; contig/coordinate/identity/coverage columns are not included in amr.metadata.tsv."
+    },
+    {
+      "source_organization": "NCBI",
+      "resource_name": "AMRFinderPlus Reference Gene Catalog",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/latest/ReferenceGeneCatalog.txt",
+      "retrieved_at_utc": "2026-12-06T17:34:49Z",
+      "original_filename": "ReferenceGeneCatalog.txt",
+      "file_size_bytes": 2350805,
+      "sha256": "396ccc7b02ad9e56219abed6da513648b5f08259878ab3f8fdc3a6558ad55592",
+      "original_file_format": "TSV (tab-delimited)",
+      "download_method": "Direct HTTPS download",
+      "query_and_filters": "Latest ReferenceGeneCatalog.txt (PRJNA313047)",
+      "ncbi_snapshot_id": "latest",
+      "amrfinderplus_version": "Unavailable",
+      "refgene_db_version": "2026-10-29.1",
+      "source_record_count": 11554,
+      "missing_metadata_notes": "Used for AMR element type, subtype, class, subclass, and product_name enrichment."
+    },
+    {
+      "source_organization": "NCBI",
+      "resource_name": "NCBI Pathogen Detection Escherichia coli and Shigella AMR Metadata (Complete Snapshot)",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Escherichia_coli_Shigella/latest_snps/AMR/PDG000000004.6500.amr.metadata.tsv",
+      "retrieved_at_utc": "2026-12-06T17:47:41Z",
+      "original_filename": "PDG000000004.6500.amr.metadata.full.tsv",
+      "file_size_bytes": 559978414,
+      "sha256": "dec1e9284fe2fac587fe86f53d062792f0c342007b38e70d1f484804a730395d",
+      "original_file_format": "TSV (tab-delimited)",
+      "download_method": "Direct HTTPS full-file download (HTTP 200 OK, Content-Length verified)",
+      "query_and_filters": "Organism group: Escherichia coli and Shigella; complete snapshot PDG000000004.6500",
+      "ncbi_snapshot_id": "PDG000000004.6500",
+      "amrfinderplus_version": "3.11.26, 4.0.19, 4.2.5, 4.2.7",
+      "refgene_db_version": "2023-08-08.2, 2024-12-18.1, 2025-03-25.1, 2025-12-03.1, 2026-01-21.1, 2026-03-24.1, 2026-05-15.1, 2026-08-07.1, 2026-10-29.1",
+      "source_record_count": 599355,
+      "missing_metadata_notes": "Complete snapshot; some isolates have NULL collection_date or geo_loc_name; contig/coordinate/identity/coverage columns are not included in amr.metadata.tsv."
+    }
+  ]
+}

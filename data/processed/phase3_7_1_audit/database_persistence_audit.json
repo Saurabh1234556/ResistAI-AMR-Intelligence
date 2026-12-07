@@ -1,0 +1,9 @@
+{
+  "alembic_current": "0001_initial_schema (head)",
+  "analysis_created_status": "completed",
+  "reports_persisted_count": 1,
+  "audit_events_count_for_project": 32,
+  "foreign_key_enforced": true,
+  "batch_20_persisted_total_predictions": 28,
+  "invalid_leakage_status": 400
+}

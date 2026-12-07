@@ -6,15 +6,12 @@ import platform
 from datetime import datetime, timezone
 from typing import Any
 
+import importlib
 import matplotlib
 import networkx as nx
 import numpy as np
-import openpyxl
 import pandas as pd
-import plotly
 import scipy
-import streamlit
-from Bio import __version__ as biopython_version
 
 from src.analytics.cooccurrence import build_cooccurrence_network
 from src.analytics.resistance_profile import summarize_resistance_profiles
@@ -54,19 +51,27 @@ STATISTICAL_REFERENCES: list[str] = [
 ]
 
 
+def _opt_pkg_version(module_name: str) -> str:
+    try:
+        mod = importlib.import_module(module_name)
+        return str(getattr(mod, "__version__", "Unavailable"))
+    except ImportError:
+        return "Unavailable"
+
+
 def get_environment_versions() -> dict[str, str]:
     """Return verified runtime library versions from the active Python environment."""
     return {
         "python": platform.python_version(),
-        "streamlit": getattr(streamlit, "__version__", "Unavailable"),
+        "streamlit": _opt_pkg_version("streamlit"),
         "pandas": getattr(pd, "__version__", "Unavailable"),
         "numpy": getattr(np, "__version__", "Unavailable"),
-        "plotly": getattr(plotly, "__version__", "Unavailable"),
+        "plotly": _opt_pkg_version("plotly"),
         "networkx": getattr(nx, "__version__", "Unavailable"),
         "scipy": getattr(scipy, "__version__", "Unavailable"),
         "matplotlib": getattr(matplotlib, "__version__", "Unavailable"),
-        "openpyxl": getattr(openpyxl, "__version__", "Unavailable"),
-        "biopython": biopython_version or "Unavailable",
+        "openpyxl": _opt_pkg_version("openpyxl"),
+        "biopython": _opt_pkg_version("Bio"),
     }
 
 

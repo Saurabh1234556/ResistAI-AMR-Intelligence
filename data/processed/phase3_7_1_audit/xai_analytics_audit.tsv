@@ -1,0 +1,11 @@
+endpoint	status_code	passed
+GET /api/xai/overview	200	True
+GET /api/xai/ampicillin	200	True
+GET /api/analytics/datasets	200	True
+GET /api/analytics/overview	200	True
+GET /api/analytics/genes	200	True
+GET /api/analytics/resistance-profiles	200	True
+GET /api/analytics/species	200	True
+GET /api/analytics/cooccurrence	200	True
+GET /api/analytics/surveillance	200	True
+GET /api/analytics/reports	200	True

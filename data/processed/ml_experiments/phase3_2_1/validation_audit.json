@@ -1,0 +1,19 @@
+{
+  "audit_version": "3.2.1",
+  "timestamp_utc": "2026-12-06T19:16:34Z",
+  "phase3_2_issues_found": [
+    "Model and feature-block selection in original src/ml/benchmark.py used outer test PR-AUC/ROC-AUC rather than inner_cv_pr_auc.",
+    "Outer holdout split selection picked 1-BioProject test folds for ampicillin, gentamicin, trimethoprim-sulfamethoxazole, and tetracycline due to dominant BioProjects (PRJNA292663, PRJNA809394, PRJNA966974).",
+    "Sigmoid calibration slightly degraded Brier score on 35/112 Phase 3.2 runs under cross-BioProject distribution shift."
+  ],
+  "corrections_applied": [
+    "Model and feature-block selection now uses strictly training-only BioProject-grouped inner_cv_pr_auc with X_test=None during selection.",
+    "Outer test partition requires min_test_bioprojects=2 so all holdout evaluations span multiple independent BioProjects.",
+    "Added full 5-fold outer StratifiedGroupKFold nested CV reporting for the inner-CV-selected pipeline per antibiotic.",
+    "Meropenem remains separated as exploratory_only (104 R / 6,325 S; 1.62% prevalence)."
+  ],
+  "selection_changed_count": 5,
+  "leakage_checks_passed": 6,
+  "total_leakage_checks": 6,
+  "revised_primary_antibiotics": 7
+}

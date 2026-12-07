@@ -1,0 +1,14 @@
+{
+  "audit_version": "3.4.1",
+  "models_audited": 8,
+  "all_sha256_verified": true,
+  "all_parity_passed": true,
+  "all_feature_reconstruction_passed": true,
+  "all_api_checks_passed": true,
+  "defects_found_and_fixed": [
+    "validate_amrfinder_annotations did not reject null/empty sample_id or gene_symbol, nor missing fam__/cls__ columns when ReferenceGeneCatalog fallback is absent.",
+    "transform_amrfinder_annotations lacked ReferenceGeneCatalog enrichment and uppercase normalization for cls__ drug-class features.",
+    "requirements.txt omitted ML and FastAPI runtime dependencies (scikit-learn, xgboost, shap, joblib, fastapi, uvicorn, pydantic, httpx).",
+    "API /models and /predict routes lacked 503 guard when app.state.engine is None."
+  ]
+}

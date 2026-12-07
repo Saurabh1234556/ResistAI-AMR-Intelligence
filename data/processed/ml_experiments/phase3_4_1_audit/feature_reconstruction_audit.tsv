@@ -1,0 +1,4 @@
+fixture_name	n_expected_ones	n_reconstructed_ones	exact_vector_parity	exact_column_order
+acquired_blaTEM1_E4	3	3	True	True
+point_gyrA_S83L_E3	1	1	True	True
+intrinsic_blaEC_E4	3	3	True	True

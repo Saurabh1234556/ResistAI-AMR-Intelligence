@@ -1,0 +1,13 @@
+{
+  "installation_method": "Official Docker Ubuntu APT repository (noble)",
+  "docker_engine_version": "29.10.1 (build c48360f)",
+  "docker_compose_version": "v5.8.1",
+  "containerd_version": "v2.4.2",
+  "docker_service_status": "active",
+  "postgres_container_name": "resistai-postgres",
+  "postgres_image": "postgres:16",
+  "postgres_version": "16.16",
+  "postgres_port_binding": "127.0.0.1:5432:5432",
+  "postgres_health": "healthy",
+  "non_root_docker_group_added": false
+}

@@ -1,0 +1,16 @@
+{
+  "audit_version": "3.7.1",
+  "target_url": "http://127.0.0.1:8080",
+  "models_endpoint_count": 8,
+  "all_auth_checks_passed": true,
+  "all_project_dataset_checks_passed": true,
+  "all_prediction_parity_passed": true,
+  "all_xai_analytics_passed": true,
+  "batch_predict_status": 200,
+  "ui_prediction_persisted": false,
+  "ui_mobile_drawer_ok": true,
+  "ui_page_errors_count": 0,
+  "ui_console_errors_count": 0,
+  "ui_page_errors": [],
+  "ui_console_errors": []
+}

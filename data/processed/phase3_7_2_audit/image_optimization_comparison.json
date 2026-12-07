@@ -1,0 +1,11 @@
+{
+  "before_backend_image_gb": 2.01,
+  "after_backend_image_mb": 765.0,
+  "size_reduction_mb": 1245.0,
+  "size_reduction_pct": 61.9,
+  "frontend_image_mb": 74.7,
+  "backend_build_duration_sec": 54.8,
+  "all_8_models_parity_passed": true,
+  "xgboost_cpu_version": "3.4.0",
+  "scikit_learn_pinned": "1.9.0"
+}

@@ -1,0 +1,9 @@
+antibiotic	validation_tier	api_probability	local_engine_probability	abs_diff	parity_pass
+ampicillin	primary	0.926142	0.926142	0.0	True
+ciprofloxacin	primary	0.581009	0.581009	0.0	True
+gentamicin	primary	0.966925	0.966925	0.0	True
+trimethoprim-sulfamethoxazole	primary	0.944688	0.944688	0.0	True
+tetracycline	primary	0.981743	0.981743	0.0	True
+ceftriaxone	primary	0.961846	0.961846	0.0	True
+amoxicillin-clavulanic acid	primary	0.868272	0.868272	0.0	True
+meropenem	exploratory_only	0.553784	0.553784	0.0	True

@@ -1,0 +1,25 @@
+{
+  "before_optimization_main_js_kb": 751.13,
+  "after_optimization_chunks": {
+    "Card-DrAJZnzm.js": 1.86,
+    "CooccurrencePage-CZPPbN7y.js": 2.2,
+    "DataTable-Ds-qArny.js": 1.8,
+    "ExplainableAiPage-Dadr0Kc1.js": 4.28,
+    "GeneExplorerPage-Do4oPOHr.js": 1.49,
+    "MlPredictionPage-dVJqB3kj.js": 10.44,
+    "ModelsInfoPage-D_J8bwbt.js": 3.38,
+    "OverviewPage-DtidGnIw.js": 3.08,
+    "ReportsPage-_lWh29Z9.js": 1.78,
+    "ResistanceProfilesPage-Bh-q728e.js": 2.07,
+    "SpeciesComparisonPage-3zx2vy_T.js": 1.5,
+    "SurveillancePage-C7xCM8mj.js": 1.99,
+    "UploadAnalysisPage-CIPGpg9k.js": 3.73,
+    "charts-vendor-C6lhf2EW.js": 401.32,
+    "index-Bh96UTOJ.js": 255.86,
+    "play-D5Gg2W3a.js": 0.34,
+    "react-vendor-f2c5KGKu.js": 41.26
+  },
+  "eslint_errors": 0,
+  "eslint_warnings": 0,
+  "typescript_errors": 0
+}

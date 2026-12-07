@@ -1,0 +1,4 @@
+network	category_scope	min_prevalence_pct	min_shared_isolates	fdr_alpha	nodes	tested_pairs	significant_pairs_bh	retained_edges	density	connected_components
+Network A: Acquired AMR Genes Only	Acquired antimicrobial resistance gene	5.0	5	0.05	24	276	156	156	0.5652	1
+Network B: Acquired + Intrinsic Determinants	Acquired antimicrobial resistance gene + Intrinsic resistance-associated gene	5.0	5	0.05	28	378	166	166	0.4392	2
+Network C: Point Mutations Only	Point mutation or resistance-associated allele	5.0	5	0.05	9	36	27	25	0.6944	1

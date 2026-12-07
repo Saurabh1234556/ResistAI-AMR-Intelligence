@@ -1,0 +1,9 @@
+field	populated_count	missing_count	populated_pct	missing_pct
+collection_year	418	82	83.6	16.4
+country	440	60	88.0	12.0
+location	440	60	88.0	12.0
+isolation_source	316	184	63.2	36.8
+assembly_accession	406	94	81.2	18.8
+biosample_accession	500	0	100.0	0.0
+amrfinderplus_version	500	0	100.0	0.0
+refgene_db_version	500	0	100.0	0.0
